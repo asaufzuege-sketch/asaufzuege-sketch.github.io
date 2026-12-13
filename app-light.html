@@ -1,301 +1,197 @@
 <!DOCTYPE html>
-
-<html lang="de">
+<html lang="de" data-i18n-page="" data-title-key="title.light">
 <head>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5732672425319405"></script>
 <meta charset="utf-8"/>
 <meta content="index, follow" name="robots"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="SmartHockey Light ist die einfache Einstiegslösung für Eishockey-Statistiken, Saisonüberblick und datengestützte Rückblicke in kleinen Teams." name="description"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <meta content="SmartHockey Products" name="author"/>
-<title>SmartHockey Light – Hockey-Statistiken einfach erfassen</title>
-<link href="https://smarthockeyproducts.com/app-light.html" rel="canonical"/>
+<meta content="#eaf3fa" name="theme-color"/>
 <link href="Favicon%20Website%20Tatze.ico" rel="icon" type="image/x-icon"/>
 <link href="Favicon%20Website%20Tatze.ico" rel="shortcut icon" type="image/x-icon"/>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5732672425319405"></script>
-<style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background: url('ice-bg.jpg') center center / cover no-repeat fixed; background-color: #0a1628; color: #e0e0e0; line-height: 1.6; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        header { background: linear-gradient(135deg, rgba(26,26,46,0.85) 0%, rgba(22,33,62,0.85) 100%); padding: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.3); position: sticky; top: 0; z-index: 100; }
-        header .container { display: flex; justify-content: flex-start; align-items: center; flex-wrap: wrap; gap: 20px; }
-        .logo { font-size: 1.8rem; font-weight: bold; color: #fff; display: flex; align-items: center; gap: 10px; }
-        .logo-img { height: 45px; width: auto; filter: brightness(0) invert(1); }
-        nav { display: flex; gap: 30px; align-items: center; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
-        nav a { color: #e0e0e0; text-decoration: none; transition: color 0.3s; font-weight: 500; font-size: 1.1rem; }
-        nav a:hover { color: #2563eb; }
-        nav a.active { color: #2563eb; }
-        .hero { background: linear-gradient(135deg, rgba(10,22,40,0.9) 0%, rgba(15,52,96,0.85) 100%); padding: 60px 0 40px; text-align: center; }
-        .hero h1 { font-size: 2.5rem; color: #fff; margin-bottom: 10px; }
-        .hero .app-hero-icon { width: 100px; height: 100px; border-radius: 20px; margin-bottom: 20px; box-shadow: 0 8px 30px rgba(37,99,235,0.4); }
-        .hero p { font-size: 1.1rem; color: #a0b0c0; max-width: 700px; margin: 0 auto; }
-        .content-section { padding: 60px 0; }
-        .content-card { background: linear-gradient(135deg, rgba(22,33,62,0.85) 0%, rgba(15,52,96,0.85) 100%); border-radius: 15px; padding: 40px; margin-bottom: 30px; border: 2px solid #2a2a3e; box-shadow: 0 5px 20px rgba(0,0,0,0.3); }
-        .content-card h2 { color: #2563eb; font-size: 1.8rem; margin-bottom: 20px; }
-        .content-card h3 { color: #60a0e0; font-size: 1.3rem; margin: 20px 0 10px; }
-        .content-card p { margin-bottom: 15px; color: #c0ccd8; line-height: 1.8; }
-        .content-card ul { margin: 10px 0 20px 20px; }
-        .content-card ul li { margin-bottom: 8px; color: #c0ccd8; line-height: 1.7; }
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0; }
-        .feature-item { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 20px; }
-        .feature-item h4 { color: #2563eb; margin-bottom: 8px; }
-        .feature-item p { margin: 0; font-size: 0.95rem; }
-        .status-notice { background: rgba(37,99,235,0.15); border: 2px solid #2563eb; border-radius: 10px; padding: 20px; margin: 20px 0; text-align: center; }
-        .status-notice p { color: #e0e0e0; font-size: 1.1rem; margin: 0; }
-        .btn { display: inline-block; padding: 12px 30px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; transition: background-color 0.3s, transform 0.2s; text-align: center; }
-        .btn:hover { background-color: #1d4ed8; transform: scale(1.05); }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
-        .comparison-table th, .comparison-table td { padding: 12px 16px; text-align: center; border: 1px solid #2a2a3e; }
-        .comparison-table th { background: rgba(37,99,235,0.2); color: #60a0e0; font-weight: 600; }
-        .comparison-table tr:nth-child(even) { background: rgba(255,255,255,0.03); }
-        .comparison-table td:first-child { text-align: left; font-weight: 500; color: #c0ccd8; }
-        .app-card-mini { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 25px; text-align: center; }
-        .app-card-mini img { width: 70px; height: 70px; border-radius: 14px; margin-bottom: 15px; }
-        .app-card-mini h3 { color: #fff; margin-bottom: 10px; }
-        .app-card-mini p { font-size: 0.95rem; color: #a0b0c0; margin-bottom: 15px; }
-        .apps-mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 20px 0; }
-        footer { background: linear-gradient(135deg, rgba(26,26,46,0.95) 0%, rgba(22,33,62,0.95) 100%); padding: 30px 0; text-align: center; color: #a0a0a0; border-top: 1px solid #2a2a3e; margin-top: 40px; }
-        footer p { margin-bottom: 8px; }
-        footer a { color: #a0a0a0; text-decoration: none; }
-        footer a:hover { color: #2563eb; }
-        @media (max-width: 768px) { nav { gap: 15px; } .hero h1 { font-size: 1.8rem; } .content-card { padding: 25px; } .comparison-table { font-size: 0.85rem; } .comparison-table th, .comparison-table td { padding: 8px; } }
-            /* Google Translate – banner ausblenden */
-        .goog-te-banner-frame { display: none !important; }
-        body { top: 0 !important; position: static !important; }
-        /* Language Switcher */
-        #google_translate_element { position: absolute; left: -9999px; top: -9999px; visibility: hidden; }
-        .lang-switcher { position: relative; padding-left: 12px; flex-shrink: 0; }
-        .lang-icon-btn { background: none; border: none; cursor: pointer; color: #e0e0e0; display: flex; align-items: center; padding: 6px; border-radius: 8px; transition: background 0.2s; }
-        .lang-icon-btn:hover { background: rgba(255,255,255,0.1); }
-        .lang-dropdown { display: none; position: absolute; right: 0; top: calc(100% + 8px); background: rgba(15,25,50,0.97); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; min-width: 150px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); z-index: 9999; overflow: hidden; }
-        .lang-dropdown.open { display: block; }
-        .lang-dropdown a { display: block; padding: 10px 18px; color: #e0e0e0; text-decoration: none; font-size: 0.92rem; transition: background 0.15s, color 0.15s; }
-        .lang-dropdown a:hover { background: rgba(37,99,235,0.25); color: #fff; }
-        .lang-dropdown a.active-lang { color: #2563eb; font-weight: 600; }
-        .goog-te-gadget-simple { background: transparent !important; border: none !important; }
-        .goog-te-menu-value { color: white !important; }
-        .goog-te-menu-value span { color: white !important; }
-        </style>
+<link href="site.css" rel="stylesheet"/>
+<script src="lang.js"></script>
+<script src="i18n.js"></script>
+<meta content="SmartHockey Light: die kostenlose Hockey-Statistik-App für Nachwuchs- und Amateurteams. Tore, Assists, Torschuss-Karte und Saisonübersicht – offline und ohne Login." name="description"/>
+<title>SmartHockey Light</title>
+<link href="https://smarthockeyproducts.com/app-light.html" rel="canonical"/>
+<style>:root { --app: #7fa6c6; --app-2: #b6d0e4; --app-3: #4f7b9b; }</style>
 </head>
 <body>
 <header>
-<div class="container">
-<div class="logo">
-<img alt="SmartHockey Products" class="logo-img" src="logo.png"/>
-<span>SmartHockey Products</span>
-</div>
-<nav>
-<a href="index.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M8 0L0 6v10h6v-6h4v6h6V6L8 0z"></path></svg>Home</a>
-<a class="active" href="app-comparison.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm6 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0z" fill-rule="evenodd"></path></svg>Apps</a>
-<a href="shop.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H13.5a.5.5 0 0 1 .491.592l-1.5 7A.5.5 0 0 1 12 12H5a.5.5 0 0 1-.491-.408L3.01 4H.5a.5.5 0 0 1-.5-.5zM3.325 5l1.2 6h7.95l1.286-6zM5 14a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Shop</a>
-<a href="testimonials.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.283.95l-3.523 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path></svg>Testimonials</a>
-<a href="ressourcen.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/></svg>Ressourcen</a>
-<a href="coaching-tipps.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814zm-9.44 9.604a1.5 1.5 0 0 0 1.5-1.5V11h-1.5A1.5 1.5 0 0 0 2.812 12.5v1.5h1.5z"/></svg>Blog</a>
-</nav>
-<!-- Google Translate Widget -->
-<div class="lang-switcher" id="lang-switcher">
-  <button class="lang-icon-btn" id="lang-icon-btn" aria-label="Sprache wählen" title="Sprache wählen" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="12" cy="12" r="10"/>
-      <line x1="2" y1="12" x2="22" y2="12"/>
-      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-    </svg>
-  </button>
-  <div class="lang-dropdown" id="lang-dropdown">
-    <a href="#" onclick="setLang('de');return false;">🇩🇪 Deutsch</a>
-    <a href="#" onclick="setLang('en');return false;">🇬🇧 English</a>
-    <a href="#" onclick="setLang('fr');return false;">🇫🇷 Français</a>
-    <a href="#" onclick="setLang('ru');return false;">🇷🇺 Русский</a>
-    <a href="#" onclick="setLang('cs');return false;">🇨🇿 Čeština</a>
-    <a href="#" onclick="setLang('sv');return false;">🇸🇪 Svenska</a>
-    <a href="#" onclick="setLang('fi');return false;">🇫🇮 Suomi</a>
-  </div>
-</div>
-<!-- Google Translate (hidden engine) -->
-<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;"></div>
-<script>
-function googleTranslateElementInit(){
-  new google.translate.TranslateElement({
-    pageLanguage:'de',
-    includedLanguages:'de,en,fr,ru,cs,sv,fi',
-    layout:google.translate.TranslateElement.InlineLayout.SIMPLE,
-    autoDisplay:false
-  },'google_translate_element');
-}
-function setLang(lang){
-  var sel=document.querySelector('#google_translate_element select');
-  if(sel){
-    sel.value=lang;
-    sel.dispatchEvent(new Event('change'));
-  } else {
-    // fallback: use cookie approach
-    document.cookie='googtrans=/auto/'+lang+';path=/;domain=.'+window.location.hostname;
-    location.reload();
-  }
-  document.getElementById('lang-dropdown').classList.remove('open');
-}
-document.addEventListener('click',function(e){
-  var d=document.getElementById('lang-dropdown');
-  if(d && !document.getElementById('lang-switcher').contains(e.target)) d.classList.remove('open');
-});
-// Hide Google top bar
-var s=document.createElement('style');
-s.textContent='.goog-te-banner-frame{display:none!important;}body{top:0!important;}';
-document.head.appendChild(s);
-</script>
-<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-</div>
-</header>
-<div class="hero">
-<div class="container">
-<img alt="SmartHockey Light" class="app-hero-icon" src="app-icon-light.png"/>
-<h1>SmartHockey Light</h1>
-<p>
-
-
-Kostenlos im Google Play Store erhältlich – die Einstiegslösung für Einzelspieler und kleine Teams
-
-
-
-
-
-</p>
-</div>
-</div>
-<section class="content-section">
-<div class="container">
-
-
-<div class="content-card">
-<h2>SmartHockey Light – Smarte Hockey-Statistiken für jeden Spieler</h2>
-<p>SmartHockey Light ist die perfekte Einstiegslösung für Nachwuchsteams, Einzelspieler und Amateur Teams. Die App ist jetzt kostenlos im Google Play Store verfügbar und macht das Verfolgen von Statistiken mit intuitiver Oberfläche und allen wesentlichen Funktionen direkt auf Android-Geräten zugänglich.</p>
-<p>Ob du ein Teammanager, Nachwuchs-Coach für die jüngeren Spieler oder selbst ein Freizeitspieler bist, der seine persönliche Leistung über die Saison im Blick behalten möchte und ein einfaches und effektives Werkzeug für Teamstatistiken benötigt – SmartHockey Light hat alles, was du brauchst, um deine Reise zur datengesteuerten Hockey-Verbesserung zu beginnen.</p>
-<p>Im Gegensatz zu komplexeren Lösungen konzentriert sich SmartHockey Light auf die wichtigsten Funktionen und bietet ein optimiertes Erlebnis, das keinerlei technisches Fachwissen erfordert. Du kannst in wenigen Minuten loslegen und sofort die ersten Spieldaten erfassen.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;align-items:center;background:rgba(37,99,235,0.08);border:1px solid rgba(37,99,235,0.35);border-radius:14px;padding:24px;margin:25px 0;">
-<div>
-<div style="display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(125,211,252,0.18);color:#fff;font-weight:700;margin-bottom:12px;">Kostenlos</div>
-<h3 style="margin:0 0 10px;color:#fff;">Jetzt im Google Play Store</h3>
-<p style="margin-bottom:18px;color:#c0ccd8;">Lade diese SmartHockey App direkt auf dein Android-Smartphone oder Tablet und öffne danach bei Bedarf die Detailseite erneut für weitere Infos.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;">
-<a class="btn" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" target="_blank" rel="noopener">Im Google Play Store herunterladen</a>
-<a class="btn" href="app-comparison.html" style="background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Alle Apps vergleichen</a>
-</div>
-</div>
-<div style="text-align:center;">
-<img src="qr-light.svg" alt="QR-Code zu SmartHockey Light im Google Play Store" style="width:min(100%,190px);height:auto;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,0.28);"/>
-</div>
-</div>
-<h2>Hauptfunktionen</h2>
-<div class="feature-grid">
-<div class="feature-item">
-<h4>📊 Spielerstatistiken</h4>
-<p>Verfolge Tore, Assists, Strafen und andere wichtige Leistungsindikatoren für alle deine Spieler. Erstelle über den Verlauf der Saison ein umfassendes statistisches Bild und erkenne Trends in der individuellen Leistung im Zeitverlauf.</p>
-</div>
-<div class="feature-item">
-<h4>🎯 Torschuss-Karte</h4>
-<p>Visualisiere, wo die Tore deines Teams erzielt und kassiert werden. Das Verstehen von Tormustern hilft dir, Stärken und Schwächen im Spiel deines Teams zu erkennen und gezielte Verbesserungen zu ermöglichen.</p>
-</div>
-<div class="feature-item">
-<h4>📅 Saison-Übersicht</h4>
-<p>Überwache die Leistung deines Teams über die gesamte Saison mit einer klaren Saisonübersicht. Verfolge Ergebnisse, Tordifferenzen und Tabellenstände. Sieh, wie sich dein Team im Laufe der Zeit verbessert hat.</p>
-</div>
-<div class="feature-item">
-<h4>⚡ Schnelle Dateneingabe</h4>
-<p>Gib Spieldaten schnell und effizient mit unserer optimierten Dateneingabeoberfläche ein. Erfasse Tore, Assists und Strafen in Sekunden, damit du dich während und nach den Spielen auf das Coaching konzentrieren kannst.</p>
-</div>
-</div>
-<h2>So funktioniert SmartHockey Light</h2>
-<p>SmartHockey Light ist so einfach wie möglich gestaltet und bietet dennoch leistungsstarkes Statistik-Tracking. Die App ist als Web-Applikation verfügbar, was bedeutet, dass du direkt von deinem Browser aus darauf zugreifen kannst, ohne etwas herunterladen oder installieren zu müssen.</p>
-<p>Der Einstieg dauert nur wenige Minuten. Erstelle dein Team durch Eingabe von Spielernamen und beginne dann, Spieldaten zu erfassen. Die Benutzeroberfläche ist übersichtlich und intuitiv, mit großen Schaltflächen und klaren Beschriftungen.</p>
-<p>Während eines Spiels kannst du schnell Tore und Assists protokollieren, indem du den Spieler und die Statistikart auswählst. Die App aktualisiert deine Statistiken in Echtzeit. Nach dem Spiel kannst du die Statistiken überprüfen, die Torschuss-Karte ansehen und bei Bedarf Berichte exportieren.</p>
-<p>Am Ende der Saison gibt dir die Saison-Übersicht ein vollständiges Bild der Leistung deines Teams und liefert Daten für die Planung der nächsten Saison.</p>
-<h2>Jetzt im Google Play Store verfügbar</h2>
-<p>SmartHockey Light ist jetzt direkt im Google Play Store verfügbar. So kannst du die App mit wenigen Taps installieren und deine Teamstatistiken besonders komfortabel auf Android-Smartphones und Tablets nutzen.</p>
-<p>Die App bleibt auf schnelle Datenerfassung und einfache Bedienung ausgelegt – ideal für alle, die ohne Hürden mit Hockey-Statistiken loslegen möchten.</p>
-<h2>Für wen ist SmartHockey Light?</h2>
-<p>SmartHockey Light ist perfekt für Freizeithockeyspieler, die ihre Statistiken verfolgen möchten, kleine Teams und Hobbyvereine, die nach einer erschwinglichen und einfach zu bedienenden Lösung suchen, Jugendtrainer, die ein einfaches Werkzeug ohne steile Lernkurve suchen, Spieler, die ihre eigene Entwicklung über die Zeit beobachten möchten, und alle, die neu in der Hockey-Statistik sind und mit den Grundlagen beginnen möchten.</p>
-<h2>Typischer Ablauf am Spieltag</h2>
-<p>Vor dem Spiel öffnet der Trainer SmartHockey Light im Browser – kein Login, kein Download. Er wählt sein Team und legt das Spiel an. Während der Partie erfasst er Tore und Assists mit wenigen Taps. Nach dem Spiel zeigt die Torschuss-Karte, aus welchen Zonen die Tore gefallen sind. Am Saisonende liefert die Übersicht eine klare Bilanz für das Trainerteam.</p>
-
-<h2>Welche Daten werden erfasst?</h2>
-<p>SmartHockey Light trackt die wichtigsten Spielstatistiken: Tore und Torschützen, Assists, Strafminuten, Torschuss-Positionen sowie Saison-Ergebnisse. Die Dateneingabe ist bewusst einfach gehalten, damit sich Trainer auch während des Spiels voll auf das Geschehen konzentrieren können.</p>
-
-<h2>Praktische Ressourcen rund um Light</h2>
-<p>Wenn du die wichtigsten Kennzahlen zuerst verstehen möchtest, helfen dir der <a href="hockey-statistik-guide.html">Statistik-Guide</a>, die Seite  und unser <a href="ressourcen.html">Ressourcen-Hub</a>. Für Trainer mit wachsenden Anforderungen lohnt sich später auch der Blick auf den <a href="app-comparison.html">App-Vergleich</a>.</p>
-<h2>Datenspeicherung im Browser</h2>
-<p>Alle Teamdaten und Spielstatistiken werden lokal im Browser des Geräts gespeichert. Es werden keine Daten an externe Server übertragen. Die Daten sind nach jedem Neustart des Browsers wieder verfügbar, solange der Browser-Cache nicht gelöscht wird.</p>
-
-<p style="text-align:center; margin-top:20px;">
-<a class="btn" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank">Im Google Play Store herunterladen</a>
-&nbsp;&nbsp;
-<a class="btn" href="app-comparison.html" style="background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Alle Apps vergleichen</a>
-</p>
-</div>
-
-
-
-
-
-</div>
-<section style="padding:40px 0;text-align:center;background:rgba(15,52,96,0.7);">
   <div class="container">
-    <h2 style="color:#fff;font-size:1.6rem;margin-bottom:15px;">SmartHockey Light direkt aufs Handy laden</h2>
-    <p style="color:#c0ccd8;max-width:680px;margin:0 auto 25px;font-size:1.05rem;">
-      Kostenlos, mobil optimiert und mit QR-Code sofort auf dem Smartphone installierbar.
-    </p>
-    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:center;">
-      <a href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" class="btn" style="font-size:1.05rem;padding:16px 30px;" target="_blank" rel="noopener">📱 Im Google Play Store herunterladen</a>
-      <img src="qr-light.svg" alt="QR-Code für den Google Play Store Download" style="width:150px;max-width:100%;height:auto;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,0.28);"/>
+    <a class="brand" href="index.html"><img alt="" src="logo.png"/><span>SmartHockey</span></a>
+    <nav class="main" id="main-nav">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a class="active" href="app-comparison.html" data-i18n="nav.apps">Apps</a>
+      <a href="shop.html" data-i18n="nav.shop">Shop</a>
+      <a href="testimonials.html" data-i18n="nav.testimonials">Testimonials</a>
+      <a href="ressourcen.html" data-i18n="nav.resources">Ressourcen</a>
+      <a href="coaching-tipps.html" data-i18n="nav.blog">Blog</a>
+    </nav>
+    <button aria-label="Menü öffnen" data-i18n-attr="aria-label:menu" class="burger-btn" id="burger-btn" onclick="document.getElementById('main-nav').classList.toggle('mobile-open')">☰</button>
+    <div class="lang-switcher" id="lang-switcher">
+      <button class="lang-icon-btn" id="lang-icon-btn" aria-label="Sprache wählen" data-i18n-attr="aria-label:lang.title;title:lang.title" title="Sprache wählen" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span id="lang-code">DE</span>
+      </button>
+      <div class="lang-dropdown" id="lang-dropdown"></div>
     </div>
   </div>
-</section>
-</section>
+</header>
+
+<main>
+  <section class="app-hero">
+    <svg class="rinklines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4">
+<rect x="-80" y="60" width="1360" height="580" rx="240"/><line x1="600" y1="60" x2="600" y2="640" stroke-width="8"/><line x1="330" y1="60" x2="330" y2="640"/><line x1="870" y1="60" x2="870" y2="640"/>
+<circle cx="600" cy="350" r="120"/><circle cx="600" cy="350" r="8" fill="#fff"/><circle cx="140" cy="210" r="90"/><circle cx="140" cy="490" r="90"/><circle cx="1060" cy="210" r="90"/><circle cx="1060" cy="490" r="90"/></g></svg>
+    <div class="container">
+      <a class="back-link" href="index.html#apps" data-i18n="ap.back">← Alle Apps</a>
+      <div class="stage">
+        <div class="phone" id="phone">
+          <div class="back"><div class="cam"><i></i><i></i><i></i></div><img alt="" src="logo.png"/><span>SMARTHOCKEY</span></div>
+          <div class="front"><div class="screen"><div class="island"></div><img alt="SmartHockey Light Screen" id="screen-img" src="screens/light/1.jpg"/><div class="glare"></div></div></div>
+        </div>
+        <div class="floor" id="floor"></div>
+      </div>
+      <div class="screen-dots" id="dots"></div>
+      <div class="stage-caption" data-i18n="ap.screens">Echte Screens aus der App</div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="app-info glass">
+      <div>
+        <div class="ttl"><img alt="SmartHockey Light Icon" src="app-icon-light.png"/><div><h1>SmartHockey Light</h1><span class="price" data-i18n="price.light"></span></div></div>
+        <div class="tagline" data-i18n="light.tag"></div>
+        <p class="intro" data-i18n="light.intro"></p>
+      </div>
+      <div class="get">
+        <a href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank"><img alt="Google Play" data-i18n-attr="alt:play.alt" class="play-badge" src="google-play-badge.svg"/></a>
+        <img alt="QR SmartHockey Light" class="qrimg" src="qr-light.svg"/>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:30px"><div class="kicker">SmartHockey Light</div><h2 class="title" data-i18n="ap.features">Hauptfunktionen</h2></div>
+      <div class="features">
+        <div class="feature glass reveal"><div class="num">1</div><h3 data-i18n="light.x1.t"></h3><p data-i18n="light.x1.d"></p></div>
+        <div class="feature glass reveal"><div class="num">2</div><h3 data-i18n="light.x2.t"></h3><p data-i18n="light.x2.d"></p></div>
+        <div class="feature glass reveal"><div class="num">3</div><h3 data-i18n="light.x3.t"></h3><p data-i18n="light.x3.d"></p></div>
+        <div class="feature glass reveal"><div class="num">4</div><h3 data-i18n="light.x4.t"></h3><p data-i18n="light.x4.d"></p></div>
+        <div class="feature glass reveal"><div class="num">5</div><h3 data-i18n="light.x5.t"></h3><p data-i18n="light.x5.d"></p></div>
+        <div class="feature glass reveal"><div class="num">6</div><h3 data-i18n="light.x6.t"></h3><p data-i18n="light.x6.d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:10px">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:30px"><h2 class="title" data-i18n="ap.how">So funktioniert's</h2></div>
+      <div class="steps">
+        <div class="step glass reveal"><h3 data-i18n="ap.s1.t"></h3><p data-i18n="ap.s1.d"></p></div>
+        <div class="step glass reveal"><h3 data-i18n="ap.s2.t"></h3><p data-i18n="ap.s2.d"></p></div>
+        <div class="step glass reveal"><h3 data-i18n="ap.s3.t"></h3><p data-i18n="ap.s3.d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:10px">
+    <div class="container">
+      <div class="band glass reveal">
+        <div><h2 data-i18n="ap.cta">Bereit fürs nächste Spiel?</h2><p>SmartHockey Light · <span data-i18n="price.light"></span></p></div>
+        <a class="btn btn-red" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank" data-i18n="ap.install">Im Play Store installieren</a>
+      </div>
+      <div class="reveal" style="margin:56px 0 22px"><h2 class="title" style="font-size:1.6rem" data-i18n="ap.others">Weitere SmartHockey-Apps</h2></div>
+      <div class="others">
+        <a class="other glass reveal" href="app-pro.html"><img alt="" src="app-icon-pro.png"/><div><h3>SmartHockey Pro</h3><p data-i18n="pro.tag"></p></div></a>
+        <a class="other glass reveal" href="app-inline.html"><img alt="" src="app-icon-inline.png"/><div><h3>SmartHockey Inline</h3><p data-i18n="inline.tag"></p></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
 <footer>
-<div class="container">
-<nav style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-bottom:20px;font-size:0.95rem;">
-<a href="index.html">Home</a>
-<a href="app-comparison.html">Apps</a>
-<a href="shop.html">Shop</a>
-<a href="testimonials.html">Testimonials</a>
-<a href="ressourcen.html">Ressourcen</a>
-<a href="coaching-tipps.html">Blog</a>
-<a href="faq.html">FAQ</a>
-<a href="hockey-statistik-guide.html">Statistik-Guide</a>
-<a href="about.html">Über uns</a>
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="terms.html">AGB</a>
-</nav>
-<p>© 2026 SmartHockey Products · 8200 Schaffhausen, Schweiz · 
-               <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a>
-</p>
-</div>
+  <div class="container">
+    <div class="cols">
+      <div class="fbrand"><img alt="" src="logo.png"/>SmartHockey Products</div>
+      <nav>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="app-comparison.html" data-i18n="nav.apps">Apps</a>
+        <a href="shop.html" data-i18n="nav.shop">Shop</a>
+        <a href="testimonials.html" data-i18n="nav.testimonials">Testimonials</a>
+        <a href="ressourcen.html" data-i18n="nav.resources">Ressourcen</a>
+        <a href="coaching-tipps.html" data-i18n="nav.blog">Blog</a>
+        <a href="faq.html" data-i18n="f.faq">FAQ</a>
+        <a href="hockey-statistik-guide.html" data-i18n="f.guide">Statistik-Guide</a>
+        <a href="about.html" data-i18n="f.about">Über uns</a>
+        <a href="impressum.html" data-i18n="f.imprint">Impressum</a>
+        <a href="datenschutz.html" data-i18n="f.privacy">Datenschutz</a>
+        <a href="terms.html" data-i18n="f.terms">AGB</a>
+      </nav>
+    </div>
+    <div class="legal">
+      <span>© 2026 SmartHockey Products · <span data-i18n="f.addr">8200 Schaffhausen, Schweiz</span> · <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a></span>
+      
+    </div>
+  </div>
 </footer>
+
+<div id="cookie-banner">
+  <div class="cookie-content">
+    <div class="cookie-text" data-i18n="cookie.text">Wir nutzen Cookies, um Google AdSense zu ermöglichen und Ihr Erlebnis zu verbessern. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</div>
+    <button class="cookie-btn" onclick="acceptCookies()" data-i18n="cookie.ok">OK, verstanden</button>
+  </div>
+</div>
+
 <script>
-        (function() {
-        })();
-    </script>
-<!-- Hinweis: Für volle EWR/UK/IAB-TCF-2.2-Konformität sollte langfristig eine Google-zertifizierte CMP (iubenda, Cookiebot, Didomi, Termly) eingebunden werden. Diese einfache Lösung ist eine Übergangslösung. -->
-<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(15,15,30,0.97);color:#e0e0e0;padding:20px;z-index:9999;border-top:2px solid #2563eb;box-shadow:0 -4px 20px rgba(0,0,0,0.5);">
-<div class="cookie-content" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:15px;">
-<p class="cookie-text" style="margin:0;flex:1;min-width:280px;font-size:0.95rem;">
-      🍪 Diese Website verwendet Cookies und Drittanbieter-Dienste (z. B. Google AdSense), um Inhalte und Werbung anzuzeigen. Mehr in unserer <a href="datenschutz.html" style="color:#2563eb;">Datenschutzerklärung</a>.
-    </p>
-<div class="cookie-btns" style="display:flex;gap:10px;flex-wrap:wrap;">
-<button class="cookie-btn btn-accept" onclick="acceptCookies()" style="background:#2563eb;color:#fff;border:none;padding:10px 24px;border-radius:6px;font-weight:bold;cursor:pointer;">OK / Verstanden</button>
-</div>
-</div>
-</div>
-<script>
-(function(){
+/* reveal on scroll */
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+document.addEventListener('click', function (e) {
+  var d = document.getElementById('lang-dropdown');
+  if (d && !document.getElementById('lang-switcher').contains(e.target)) d.classList.remove('open');
+});
+/* cookie banner */
+(function () {
   try {
-    window.acceptCookies = function() {
-      localStorage.setItem('cookie-consent', 'accepted');
-      document.getElementById('cookie-banner').style.display = 'none';
-    };
-    if (!localStorage.getItem('cookie-consent')) {
-      document.getElementById('cookie-banner').style.display = 'block';
-    }
-  } catch(e) {}
+    window.acceptCookies = function () { localStorage.setItem('cookie-consent', 'accepted'); document.getElementById('cookie-banner').style.display = 'none'; };
+    if (!localStorage.getItem('cookie-consent')) document.getElementById('cookie-banner').style.display = 'block';
+  } catch (e) {}
+})();
+SH_applyLang();
+</script>
+<script>
+(function () {
+  var screens = ["screens/light/1.jpg", "screens/light/2.jpg", "screens/light/3.jpg", "screens/light/4.jpg", "screens/light/5.jpg", "screens/light/6.jpg"];
+  var phone = document.getElementById('phone'), img = document.getElementById('screen-img'), floor = document.getElementById('floor');
+  var dots = document.getElementById('dots');
+  screens.forEach(function (s, i) { var d = document.createElement('i'); if (!i) d.className = 'on'; dots.appendChild(d); var p = new Image(); p.src = s; });
+  // thickness: stacked slices between back and front
+  for (var k = 0; k < 13; k++) { var sl = document.createElement('div'); sl.className = 'slice'; sl.style.transform = 'translateZ(' + (-6 + k) + 'px)'; phone.insertBefore(sl, phone.firstChild); }
+  var idx = 0;
+  function show(i) { idx = i; img.src = screens[i]; var ds = dots.children; for (var j = 0; j < ds.length; j++) ds[j].className = j === i ? 'on' : ''; }
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { setInterval(function () { show((idx + 1) % screens.length); }, 3200); phone.style.transform = 'rotateY(-14deg) rotateX(4deg)'; return; }
+  var HOLD = 2.4, SPIN = 1.5, CYCLE = HOLD + SPIN, start = null, swapped = -1;
+  function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  function frame(ts) {
+    if (start === null) start = ts;
+    var t = (ts - start) / 1000, c = Math.floor(t / CYCLE), u = t - c * CYCLE, a;
+    if (u < HOLD) a = -14 * Math.sin(u / HOLD * Math.PI);
+    else { a = ease((u - HOLD) / SPIN) * 360; if (a >= 90 && swapped !== c) { swapped = c; show((idx + 1) % screens.length); } }
+    phone.style.transform = 'rotateX(5deg) rotateY(' + a.toFixed(2) + 'deg)';
+    floor.style.transform = 'scaleX(' + (0.55 + 0.45 * Math.abs(Math.cos(a * Math.PI / 180))).toFixed(3) + ')';
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
