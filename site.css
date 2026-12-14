@@ -272,3 +272,6 @@
 .other img { width: 60px; height: 60px; border-radius: 16px; }
 .other h3 { color: var(--navy); font-size: 1.1rem; }
 .other p { color: var(--muted); font-size: .93rem; }
+@media (max-aspect-ratio: 1/1) {
+  .hero-bg::after { background: linear-gradient(180deg, rgba(240, 246, 251, 0.55) 0%, rgba(240, 246, 251, 0.72) 55%, rgba(234, 243, 250, 1) 100%); }
+}
