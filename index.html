@@ -308,7 +308,7 @@ SH_applyLang();
   var portrait = window.innerHeight > window.innerWidth;
   video.src = portrait ? 'intro/intro-9x16.mp4' : 'intro/intro-16x9.mp4';
   video.poster = portrait ? 'intro/poster-9x16.jpg' : 'intro/poster-16x9.jpg';
-  var TITLE_AT = 2.95, LEAVE_AT = 4.75, done = false, titled = false;
+  var TITLE_AT = 5.4, LEAVE_AT = 8.3, done = false, titled = false;
   function showTitle() { if (!titled) { titled = true; intro.classList.add('show-title'); } }
   function finish() {
     if (done) return; done = true;
@@ -329,7 +329,7 @@ SH_applyLang();
   if (p && p.catch) p.catch(function () { finish(); });
   // never trap the visitor: bail out if the video does not start, or takes too long overall
   setTimeout(function () { if (!started) finish(); }, 3500);
-  setTimeout(finish, 9000);
+  setTimeout(finish, 13000);
 })();
 </script>
 </body>
