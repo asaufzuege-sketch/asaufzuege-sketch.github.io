@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"/>
-<script src="i18n.js"></script>
+<script src="lang.js"></script><script src="i18n.js"></script>
 <meta content="index, follow" name="robots"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="About SmartHockey Products – Erfahre alles über SmartHockey Pro, SmartHockey Light und SmartHockey Inline: professionelle Eishockey-Statistik-Apps für Trainer und Teams." name="description"/>
@@ -13,197 +13,71 @@
 <link href="Favicon%20Website%20Tatze.ico" rel="icon" type="image/x-icon"/>
 <link href="Favicon%20Website%20Tatze.ico" rel="shortcut icon" type="image/x-icon"/>
 <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: url('ice-bg.jpg') center center / cover no-repeat fixed;
-            background-color: #0a1628;
-            color: #e0e0e0;
-            line-height: 1.8;
-        }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        .container-narrow { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-
-        /* Header */
-        header {
-            background: linear-gradient(135deg, rgba(26, 26, 46, 0.92) 0%, rgba(22, 33, 62, 0.92) 100%);
-            padding: 20px 0;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            backdrop-filter: blur(8px);
-        }
-        header .container {
-            display: flex;
-            justify-content: flex-start;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        .logo {
-            font-size: 1.8rem;
-            font-weight: bold;
-            color: #ffffff;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .logo-img { height: 45px; width: auto; filter: brightness(0) invert(1); }
-        nav { display: flex; gap: 30px; align-items: center; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
-        nav a {
-            color: #e0e0e0;
-            text-decoration: none;
-            transition: color 0.3s;
-            font-weight: 500;
-            font-size: 1.1rem;
-        }
-        nav a:hover { color: #2563eb; }
-        nav a.active { color: #2563eb; }
-
-        /* Main content */
-        main {
-            background: rgba(10, 22, 40, 0.82);
-            min-height: calc(100vh - 140px);
-            padding: 60px 0 80px;
-        }
-        h1 { font-size: 2.5rem; color: #ffffff; margin-bottom: 10px; line-height: 1.2; }
-        .page-subtitle { color: #2563eb; font-size: 1.1rem; font-weight: 600; margin-bottom: 40px; }
-        h2 {
+* { margin: 0; padding: 0; box-sizing: border-box; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.container-narrow { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+h1 { font-size: 2.5rem; color: #ffffff; margin-bottom: 10px; line-height: 1.2; }
+.page-subtitle { color: #2563eb; font-size: 1.1rem; font-weight: 600; margin-bottom: 40px; }
+h2 {
             font-size: 1.6rem; color: #ffffff; margin: 50px 0 16px;
             padding-bottom: 10px; border-bottom: 2px solid rgba(37, 99, 235, 0.4);
         }
-        h3 { font-size: 1.25rem; color: #90b8f8; margin: 28px 0 10px; }
-        p { color: #c8d6e8; margin-bottom: 18px; font-size: 1.05rem; }
-        strong { color: #ffffff; }
-        ul { color: #c8d6e8; padding-left: 24px; margin-bottom: 18px; }
-        ul li { margin-bottom: 8px; font-size: 1.05rem; }
-        .highlight-box {
+h3 { font-size: 1.25rem; color: #90b8f8; margin: 28px 0 10px; }
+p { color: #c8d6e8; margin-bottom: 18px; font-size: 1.05rem; }
+strong { color: #ffffff; }
+ul { color: #c8d6e8; padding-left: 24px; margin-bottom: 18px; }
+ul li { margin-bottom: 8px; font-size: 1.05rem; }
+.highlight-box {
             background: rgba(37, 99, 235, 0.12);
             border-left: 4px solid #2563eb;
             border-radius: 0 10px 10px 0;
             padding: 20px 24px; margin: 30px 0;
         }
-        .highlight-box p { margin-bottom: 0; color: #d0e0f8; font-style: italic; }
-        .app-section-badge {
+.highlight-box p { margin-bottom: 0; color: #d0e0f8; font-style: italic; }
+.app-section-badge {
             display: inline-block;
             background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
             color: #fff; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em;
             padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; text-transform: uppercase;
         }
-        .contact-box {
+.contact-box {
             background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.3);
             border-radius: 12px; padding: 28px 32px; margin-top: 50px;
         }
-        .contact-box a { color: #2563eb; text-decoration: none; }
-        .contact-box a:hover { text-decoration: underline; }
-
-        /* Footer */
-        footer {
-            background: linear-gradient(135deg, rgba(26, 26, 46, 0.98) 0%, rgba(22, 33, 62, 0.98) 100%);
-            padding: 30px 0; text-align: center; color: #a0a0a0; font-size: 0.9rem;
-        }
-        footer a { color: #a0a0a0; text-decoration: none; transition: color 0.3s; }
-        footer a:hover { color: #2563eb; }
-        .footer-links { margin-top: 12px; }
-        .footer-links a { margin: 0 10px; }
+.contact-box a { color: #2563eb; text-decoration: none; }
+.contact-box a:hover { text-decoration: underline; }
+.footer-links { margin-top: 12px; }
+.footer-links a { margin: 0 10px; }
 
         @media (max-width: 768px) {
-            h1 { font-size: 1.8rem; }
-            nav { gap: 16px; }
-            nav a { font-size: 0.95rem; }
+h1 { font-size: 1.8rem; }
         }
-            /* Google Translate – banner ausblenden */
-        .goog-te-banner-frame { display: none !important; }
-        body { top: 0 !important; position: static !important; }
-        /* Language Switcher */
-        #google_translate_element { position: absolute; left: -9999px; top: -9999px; visibility: hidden; }
-        .lang-switcher { position: relative; padding-left: 12px; flex-shrink: 0; }
-        .lang-icon-btn { background: none; border: none; cursor: pointer; color: #e0e0e0; display: flex; align-items: center; padding: 6px; border-radius: 8px; transition: background 0.2s; }
-        .lang-icon-btn:hover { background: rgba(255,255,255,0.1); }
-        .lang-dropdown { display: none; position: absolute; right: 0; top: calc(100% + 8px); background: rgba(15,25,50,0.97); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; min-width: 150px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); z-index: 9999; overflow: hidden; }
-        .lang-dropdown.open { display: block; }
-        .lang-dropdown a { display: block; padding: 10px 18px; color: #e0e0e0; text-decoration: none; font-size: 0.92rem; transition: background 0.15s, color 0.15s; }
-        .lang-dropdown a:hover { background: rgba(37,99,235,0.25); color: #fff; }
-        .lang-dropdown a.active-lang { color: #2563eb; font-weight: 600; }
-        .goog-te-gadget-simple { background: transparent !important; border: none !important; }
-        .goog-te-menu-value { color: white !important; }
-        .goog-te-menu-value span { color: white !important; }
         </style>
-<link href="legacy-light.css" rel="stylesheet"/>
+<link href="site-shell.css" rel="stylesheet"/><link href="legacy-light.css" rel="stylesheet"/>
 </head>
-<body>
-<!-- Header -->
-<header>
+<body><header>
 <div class="container">
-<a class="logo" href="index.html">
-<img alt="SmartHockey Products" class="logo-img" src="logo.png"/>
-<span>SmartHockey Products</span>
-</a>
-<nav>
-<a href="index.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M8 0L0 6v10h6v-6h4v6h6V6L8 0z"></path></svg>Home</a>
-<a href="app-comparison.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm6 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0z" fill-rule="evenodd"></path></svg>Apps</a>
-<a href="shop.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H13.5a.5.5 0 0 1 .491.592l-1.5 7A.5.5 0 0 1 12 12H5a.5.5 0 0 1-.491-.408L3.01 4H.5a.5.5 0 0 1-.5-.5zM3.325 5l1.2 6h7.95l1.286-6zM5 14a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Shop</a>
-<a href="testimonials.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.283.95l-3.523 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path></svg>Testimonials</a>
-<a href="ressourcen.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/></svg>Ressourcen</a>
-<a href="coaching-tipps.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814zm-9.44 9.604a1.5 1.5 0 0 0 1.5-1.5V11h-1.5A1.5 1.5 0 0 0 2.812 12.5v1.5h1.5z"/></svg>Blog</a>
+<a class="brand" href="index.html"><img alt="" src="logo.png"/><span>SmartHockey</span></a>
+<nav class="main" id="main-nav">
+<a data-i18n="nav.home" href="index.html">Home</a>
+<a data-i18n="nav.apps" href="app-comparison.html">Apps</a>
+<a data-i18n="nav.shop" href="shop.html">Shop</a>
+<a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
 </nav>
-<!-- Google Translate Widget -->
+<button aria-label="Menü öffnen" class="burger-btn" data-i18n-attr="aria-label:menu" id="burger-btn" onclick="document.getElementById('main-nav').classList.toggle('mobile-open')">☰</button>
 <div class="lang-switcher" id="lang-switcher">
-  <button class="lang-icon-btn" id="lang-icon-btn" aria-label="Sprache wählen" title="Sprache wählen" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="12" cy="12" r="10"/>
-      <line x1="2" y1="12" x2="22" y2="12"/>
-      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-    </svg>
-  </button>
-  <div class="lang-dropdown" id="lang-dropdown">
-    <a href="#" onclick="setLang('de');return false;">🇩🇪 Deutsch</a>
-    <a href="#" onclick="setLang('en');return false;">🇬🇧 English</a>
-    <a href="#" onclick="setLang('fr');return false;">🇫🇷 Français</a>
-    <a href="#" onclick="setLang('ru');return false;">🇷🇺 Русский</a>
-    <a href="#" onclick="setLang('cs');return false;">🇨🇿 Čeština</a>
-    <a href="#" onclick="setLang('sv');return false;">🇸🇪 Svenska</a>
-    <a href="#" onclick="setLang('fi');return false;">🇫🇮 Suomi</a>
-  </div>
+<button aria-label="Sprache wählen" class="lang-icon-btn" data-i18n-attr="aria-label:lang.title;title:lang.title" id="lang-icon-btn" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();" title="Sprache wählen">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><circle cx="12" cy="12" r="10"></circle><line x1="2" x2="22" y1="12" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span id="lang-code">DE</span>
+</button>
+<div class="lang-dropdown" id="lang-dropdown"></div>
 </div>
-<!-- Google Translate (hidden engine) -->
-<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;"></div>
-<script>
-function googleTranslateElementInit(){
-  new google.translate.TranslateElement({
-    pageLanguage:'de',
-    includedLanguages:'de,en,fr,ru,sv,fi,es',
-    layout:google.translate.TranslateElement.InlineLayout.SIMPLE,
-    autoDisplay:false
-  },'google_translate_element');
-}
-function setLang(lang){
-  var sel=document.querySelector('#google_translate_element select');
-  if(sel){
-    sel.value=lang;
-    sel.dispatchEvent(new Event('change'));
-  } else {
-    // fallback: use cookie approach
-    document.cookie='googtrans=/auto/'+lang+';path=/;domain=.'+window.location.hostname;
-    location.reload();
-  }
-  document.getElementById('lang-dropdown').classList.remove('open');
-}
-document.addEventListener('click',function(e){
-  var d=document.getElementById('lang-dropdown');
-  if(d && !document.getElementById('lang-switcher').contains(e.target)) d.classList.remove('open');
-});
-// Hide Google top bar
-var s=document.createElement('style');
-s.textContent='.goog-te-banner-frame{display:none!important;}body{top:0!important;}';
-document.head.appendChild(s);
-</script>
-<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </div>
-</header>
-<main>
+<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;"></div></header><main class="legacy-main">
+<!-- Header -->
+
+<div class="legacy-inner">
 <div class="container-narrow">
 <!-- Page Title -->
 <h1>
@@ -239,17 +113,8 @@ Professionelle Eishockey-Statistik-Apps für Trainer und Teams
 <li><strong>FAQ &amp; Hilfe:</strong> Antworten zu Nutzung, Funktionen und typischen Fragen aus der Trainerpraxis.</li>
 </ul>
 <!-- Intro -->
-
-
-
 <p><strong>SmartHockey Products</strong> wurde mit einer klaren Überzeugung gegründet: Jeder Eishockey- und Inline-Hockey-Trainer – unabhängig von Budget, Vereinsgröße oder technischem Hintergrund – verdient Zugang zu professionellen Spielanalyse-Tools. Viel zu lange waren detailliertes Statistik-Tracking und Leistungsanalyse das exklusive Privileg von NHL- und KHL-Franchises mit eigenen Analyse-Abteilungen und teurer Spezialsoftware. Wir sind überzeugt, dass das grundlegend falsch ist – und haben uns aufgemacht, das zu ändern.</p>
 <p>Unsere webbasierten Apps laufen auf jedem modernen Smartphone, Tablet oder Laptop – direkt im Browser, ohne Installation. Alle Daten werden lokal auf dem Gerät gespeichert, was vollständige Datenprivatsphäre ohne Cloud-Konto oder externen Server garantiert. Egal ob du ein Jugendteam, eine Hobbyliga oder einen semi-professionellen Verein trainierst – SmartHockey Products gibt dir die Analysetools, die bisher Elite-Organisationen vorbehalten waren.</p>
-
-
-
-
-
-
 <div class="highlight-box">
 <p>
 
@@ -283,19 +148,10 @@ Flagship App – Vollständige Analyse-Suite
 
 
 </div>
-
-
-
 <p>Der <strong>SmartHockey Team Tracker Pro</strong> ist unsere Flaggschiff-Anwendung – eine umfassende, browserbasierte Web-App, die speziell für Eishockey-Trainer, Co-Trainer und Analysten entwickelt wurde, die höchste Präzision bei der Spielanalyse verlangen. Im Gegensatz zu herkömmlichen Methoden mit Stift und Papier oder umständlichen Tabellenkalkulationen bringt der Team Tracker Pro eine vollständige professionelle Statistiksuite direkt in Ihre Hände – zugänglich von jedem Smartphone, Tablet oder Laptop direkt von der Bank oder dem Tribünenplatz.</p>
 <p>Das Herzstück der App ist eine leistungsstarke <strong>Echtzeit-Tracking-Engine</strong>, mit der Trainer jeden wichtigen Spielzug direkt erfassen können. Sie können <strong>Torschüsse</strong> (unterschieden nach Zonen), <strong>Tore</strong> mit vollständiger Vorlagen-Zuordnung, <strong>Strafen</strong> inklusive Art und Dauer, <strong>Powerplay</strong>- und <strong>Penaltykill</strong>-Situationen, Bully-Gewinne, geblockte Schüsse, Bodychecks, Puckverluste und Puck-Gewinne protokollieren – alles mit einem einzigen Antippen.</p>
 <p>Über das grundlegende Event-Tracking hinaus berechnet der Team Tracker Pro automatisch erweiterte Metriken. <strong>Plus/Minus-Wertungen</strong> werden für jeden Feldspieler live aktualisiert. <strong>Corsi- und Fenwick-Statistiken</strong> – der Goldstandard der modernen Eishockey-Analyse – werden kontinuierlich berechnet. Die <strong>Eiszeit</strong> pro Spieler und pro Linie wird präzise erfasst, was Trainern fundierte Entscheidungen über Spielereinsatz und Linien-Matchups ermöglicht.</p>
 <p>Die App unterstützt vollständiges <strong>Roster-Management</strong> für mehrere Teams und Saisons. Du kannst Linien definieren, Trikotnummern vergeben und Statistiken über eine gesamte Saison verfolgen. Da alle Daten lokal im Browser gespeichert werden, ist <strong>kein Server-Account erforderlich</strong> und deine Daten bleiben immer privat und unter deiner vollen Kontrolle. Die Pro-Version wird aktuell mit Testteams erprobt; öffentliche Store-Veröffentlichungen und das spätere Abo-Modell werden erst ergänzt, sobald sie öffentlich verfügbar sind.</p>
-
-
-
-
-
-
 <!-- App 2: SmartHockey Light -->
 <h2>
 
@@ -317,18 +173,9 @@ Wesentliche Statistiken – Schnell &amp; Leichtgewichtig
 
 
 </div>
-
-
-
 <p>Der <strong>SmartHockey Team Tracker Light</strong> ist die schlanke Begleit-App der SmartHockey Products Familie. Er ist für Trainer, Manager und Vereine konzipiert, die die wichtigsten Teamstatistiken schnell und effizient erfassen möchten, ohne die volle Komplexität der Pro-Version. Light ist die perfekte Wahl für kleinere Teams, Hobbyligen, Jugendvereine oder Situationen, in denen Geschwindigkeit bei der Dateneingabe wichtiger ist als umfassende analytische Tiefe.</p>
 <p>Die Light-App konzentriert sich auf das Wesentliche: Erfassung von <strong>Toren und Vorlagen</strong>, Verfolgung von <strong>Torschüssen</strong>, Verwaltung grundlegender <strong>Strafzeiten</strong> und Verschaffung eines klaren Überblicks über die Teamleistung auf einen Blick. Die Oberfläche ist bewusst vereinfacht – mit größeren Schaltflächen und weniger Schritten pro Aktion –, was sie ideal für Trainer macht, die gleichzeitig ihre Bank managen und Statistiken erfassen.</p>
 <p>Trotz der vereinfachten Oberfläche liefert die Light-App aussagekräftige Spiel-Zusammenfassungen. Trainer können überprüfen, wer getroffen hat, wer Vorlagen gegeben hat, wie viele Schüsse jeder Spieler abgegeben hat und wie die Strafsituation aussah. Wie alle SmartHockey Products Apps ist die Light-Version browserbasiert, läuft auf jedem Gerät und speichert alle Daten lokal.</p>
-
-
-
-
-
-
 <!-- App 3: SmartHockey Inline -->
 <h2>
 
@@ -350,18 +197,9 @@ Speziell für Inline- &amp; Rollhockey
 
 
 </div>
-
-
-
 <p>Der <strong>SmartHockey Inline Tracker</strong> ist eine dedizierte Statistik-Anwendung, die speziell für die Inline-Hockey- und Rollhockey-Community entwickelt wurde. Obwohl Eis- und Inline-Hockey viele Gemeinsamkeiten teilen, gibt es wichtige strukturelle Unterschiede im Spielablauf, der Teamzusammensetzung und dem Spielformat. Der Inline Tracker wurde von Grund auf entwickelt, um diese Unterschiede widerzuspiegeln.</p>
 <p>Die App unterstützt die vollständige Palette der Inline-Hockey-Statistiken: <strong>Tore und Vorlagen</strong>, <strong>Torschüsse</strong>, <strong>Strafzeiten-Tracking</strong> (inklusive der spezifischen Strafarten in Inline-Hockey-Regelwerken), <strong>Powerplay-Effizienz</strong>, <strong>Bully-Gewinnquoten</strong> und individuelle <strong>Spielerleistungsmetriken</strong> einschließlich Plus/Minus.</p>
 <p>Da Inline-Hockey-Teams oft kleinere Kader und andere Linienstrukturen als Eishockey-Teams haben, bietet der Inline Tracker flexibles Roster-Management, das die unterschiedlichen Kadergrössen von Inline-Hockey-Vereinen berücksichtigt. Der Inline Tracker ist besonders beliebt bei Trainern, die gleichzeitig Eis- und Inline-Hockey-Programme leiten. Wie alle SmartHockey Products Apps ist der Inline Tracker browserbasiert, erfordert keine Installation und garantiert durch lokale Speicherung vollständigen Datenschutz.</p>
-
-
-
-
-
-
 <!-- Our Philosophy -->
 <h2>
 
@@ -373,9 +211,6 @@ Unsere Philosophie
 
 
 </h2>
-
-
-
 <p>Bei SmartHockey Products leiten uns vier Kernprinzipien, die jede Funktion prägen, die wir entwickeln:</p>
 <ul>
 <li><strong>Zugänglichkeit zuerst:</strong> Jeder Trainer sollte unsere Tools nutzen können, nicht nur solche mit großen Budgets oder technischen Teams. Unser webbasierter Ansatz bedeutet, dass nichts installiert werden muss, keine jährliche Lizenzgebühr für Kernfunktionen anfällt und keine spezielle Hardware benötigt wird.</li>
@@ -384,12 +219,6 @@ Unsere Philosophie
 <li><strong>Kontinuierliche Verbesserung:</strong> Hockey entwickelt sich weiter, Analytik entwickelt sich weiter – und so auch unsere Produkte. Wir pflegen einen engen Dialog mit Trainern weltweit und veröffentlichen regelmäßig neue Statistikmodule und Qualitätsverbesserungen.</li>
 </ul>
 <p>Unsere Apps werden von Trainern und Teams in der ganzen DACH-Region genutzt. Die Web-Apps sind aktuell auf Deutsch verfügbar.</p>
-
-
-
-
-
-
 <!-- Contact -->
 <div class="contact-box">
 <h2 style="margin-top:0; border-bottom-color: rgba(37,99,235,0.3);">
@@ -402,56 +231,46 @@ Unsere Philosophie
 
 
 </h2>
-
-
-
 <p>Wir freuen uns immer über Nachrichten aus der Trainer-Community. Ob du ein Feature anfragen, einen Fehler melden oder einfach teilen möchtest, wie SmartHockey Products deinem Team geholfen hat – schreib uns:</p>
 <p>📧 <strong>Allgemeine Anfragen:</strong> <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a></p>
 <p>🛠️ <strong>Technischer Support:</strong> <a href="mailto:support@smarthockeyproducts.com">support@smarthockeyproducts.com</a></p>
 <p>Folge uns auch auf <a href="https://www.instagram.com/smarthockeyproducts/" rel="noopener noreferrer" target="_blank">Instagram @smarthockeyproducts</a> für die neuesten Updates, Tipps und Community-Inhalte.</p>
-
-
-
-
-
-
 </div>
 </div>
-</main>
-<footer>
+</div>
+
+
+
+
+</main><footer>
 <div class="container">
-<nav style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-bottom:20px;font-size:0.95rem;">
-<a href="index.html">Home</a>
-<a href="app-comparison.html">Apps</a>
-<a href="shop.html">Shop</a>
-<a href="testimonials.html">Testimonials</a>
-<a href="ressourcen.html">Ressourcen</a>
-<a href="coaching-tipps.html">Blog</a>
-<a href="faq.html">FAQ</a>
-<a href="hockey-statistik-guide.html">Statistik-Guide</a>
-<a href="about.html">Über uns</a>
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="terms.html">AGB</a>
+<div class="cols">
+<div class="fbrand"><img alt="" src="logo.png"/>SmartHockey Products</div>
+<nav>
+<a data-i18n="nav.home" href="index.html">Home</a>
+<a data-i18n="nav.apps" href="app-comparison.html">Apps</a>
+<a data-i18n="nav.shop" href="shop.html">Shop</a>
+<a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
+<a data-i18n="f.faq" href="faq.html">FAQ</a>
+<a data-i18n="f.guide" href="hockey-statistik-guide.html">Statistik-Guide</a>
+<a data-i18n="f.about" href="about.html">Über uns</a>
+<a data-i18n="f.imprint" href="impressum.html">Impressum</a>
+<a data-i18n="f.privacy" href="datenschutz.html">Datenschutz</a>
+<a data-i18n="f.terms" href="terms.html">AGB</a>
 </nav>
-<p>© 2026 SmartHockey Products · 8200 Schaffhausen, Schweiz · 
-               <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a>
-</p>
 </div>
-</footer>
-
-<!-- Hinweis: Für volle EWR/UK/IAB-TCF-2.2-Konformität sollte langfristig eine Google-zertifizierte CMP (iubenda, Cookiebot, Didomi, Termly) eingebunden werden. Diese einfache Lösung ist eine Übergangslösung. -->
-<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(15,15,30,0.97);color:#e0e0e0;padding:20px;z-index:9999;border-top:2px solid #2563eb;box-shadow:0 -4px 20px rgba(0,0,0,0.5);">
-<div class="cookie-content" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:15px;">
-<p class="cookie-text" style="margin:0;flex:1;min-width:280px;font-size:0.95rem;">
-      🍪 Diese Website verwendet Cookies und Drittanbieter-Dienste (z. B. Google AdSense), um Inhalte und Werbung anzuzeigen. Mehr in unserer <a href="datenschutz.html" style="color:#2563eb;">Datenschutzerklärung</a>.
-    </p>
-<div class="cookie-btns" style="display:flex;gap:10px;flex-wrap:wrap;">
-<button class="cookie-btn btn-accept" onclick="acceptCookies()" style="background:#2563eb;color:#fff;border:none;padding:10px 24px;border-radius:6px;font-weight:bold;cursor:pointer;">OK / Verstanden</button>
+<div class="legal">
+<span>© 2026 SmartHockey Products · <span data-i18n="f.addr">8200 Schaffhausen, Schweiz</span> · <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a></span>
 </div>
 </div>
+</footer><div id="cookie-banner">
+<div class="cookie-content">
+<div class="cookie-text" data-i18n="cookie.text">Wir nutzen Cookies, um Google AdSense zu ermöglichen und Ihr Erlebnis zu verbessern. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</div>
+<button class="cookie-btn" data-i18n="cookie.ok" onclick="acceptCookies()">OK, verstanden</button>
 </div>
-<script>
+</div><!-- Hinweis: Für volle EWR/UK/IAB-TCF-2.2-Konformität sollte langfristig eine Google-zertifizierte CMP (iubenda, Cookiebot, Didomi, Termly) eingebunden werden. Diese einfache Lösung ist eine Übergangslösung. --><script>
 (function(){
   try {
     window.acceptCookies = function() {
@@ -463,6 +282,9 @@ Unsere Philosophie
     }
   } catch(e) {}
 })();
-</script>
-</body>
+</script><script>
+document.addEventListener('click', function (e) { var d = document.getElementById('lang-dropdown'); var s = document.getElementById('lang-switcher'); if (d && s && !s.contains(e.target)) d.classList.remove('open'); });
+if (typeof window.acceptCookies !== 'function') { window.acceptCookies = function () { try { localStorage.setItem('cookie-consent', 'accepted'); } catch (e) {} document.getElementById('cookie-banner').style.display = 'none'; }; }
+try { if (!localStorage.getItem('cookie-consent')) document.getElementById('cookie-banner').style.display = 'block'; } catch (e) {}
+</script></body>
 </html>
