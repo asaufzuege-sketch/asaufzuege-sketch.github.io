@@ -38,7 +38,17 @@
   window.SH_t = t;
 
   function apply() {
-    if (!native) return;
+    // older pages: Google translates the content, header/footer/cookie notice use our own texts
+    var scope = native ? '' : 'header [data-i18n], footer [data-i18n], #cookie-banner [data-i18n], ';
+    if (!native) {
+      var shells = document.querySelectorAll('header, footer, #cookie-banner');
+      for (var s = 0; s < shells.length; s++) { shells[s].setAttribute('translate', 'no'); shells[s].classList.add('notranslate'); }
+      var only = document.querySelectorAll(scope.slice(0, -2));
+      for (var o = 0; o < only.length; o++) { var ov = t(only[o].getAttribute('data-i18n')); if (ov != null) only[o].innerHTML = ov; }
+      var oa = document.querySelectorAll('header [data-i18n-attr]');
+      for (var q = 0; q < oa.length; q++) { var pp = oa[q].getAttribute('data-i18n-attr').split(';'); for (var r = 0; r < pp.length; r++) { var kv2 = pp[r].split(':'); var w2 = t(kv2[1]); if (w2 != null) oa[q].setAttribute(kv2[0], w2); } }
+      return;
+    }
     root.lang = lang;
     var els = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < els.length; i++) { var v = t(els[i].getAttribute('data-i18n')); if (v != null) els[i].innerHTML = v; }
