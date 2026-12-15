@@ -294,3 +294,8 @@
 footer .social-foot { margin-left: 0; order: 2; }
 footer .social-foot a { color: rgba(255, 255, 255, .85); }
 footer .social-foot a:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+@media (max-width: 860px) {
+  footer .social-foot { gap: 10px; width: 100%; order: 0; }
+  footer .social-foot a { width: 48px; height: 48px; border-radius: 14px; background: rgba(255, 255, 255, .10); }
+  footer .social-foot svg { width: 26px; height: 26px; }
+}

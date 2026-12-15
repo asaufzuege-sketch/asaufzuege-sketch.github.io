@@ -164,3 +164,40 @@ footer .social-foot a { color: rgba(255, 255, 255, .85) !important; }
 }
 .td-steps.compact .tx small { display: none; }
 .td-steps.compact button.on .tx small { display: block; }
+
+/* Know-how: where goals are scored */
+.goal-stats .container { padding-top: 34px !important; padding-bottom: 38px !important; }
+.gs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 26px; }
+@media (max-width: 900px) { .gs-grid { grid-template-columns: 1fr; } }
+.gs-card { background: rgba(255, 255, 255, .86); border: 1px solid rgba(255, 255, 255, .9); border-radius: 20px; padding: 22px 24px; box-shadow: 0 10px 30px rgba(11, 37, 69, .10); }
+.gs-card h3, .gs-sub { color: var(--lg-navy) !important; font-size: 1.25rem; letter-spacing: -0.01em; margin-bottom: 10px; }
+.gs-card p { margin-top: 12px; line-height: 1.6; }
+.gs-tip { background: rgba(31, 95, 191, .07); border-left: 4px solid #d7141e; padding: 10px 14px; border-radius: 0 10px 10px 0; font-size: .95rem; }
+.gs-svg { width: 100%; height: auto; display: block; }
+.gs-svg text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; text-anchor: middle; }
+.gs-head { font-size: 21px; font-weight: 900; }
+.gs-lab { font-size: 17px; font-weight: 700; }
+.gs-num { font-size: 30px; font-weight: 900; }
+.gs-svg text.gs-small { font-size: 13px; fill: #5b6b7f; text-anchor: start; }
+.gs-ang { font-size: 12.5px; font-weight: 800; fill: #0b2545; }
+.gs-angv { font-size: 13px; font-weight: 700; fill: #0b2545; }
+.gs-sub { margin-top: 34px; }
+.gs-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: .92rem; }
+.gs-legend span { display: inline-block; width: 18px; height: 18px; border-radius: 50%; margin-left: 6px; }
+.gs-legend .hot { background: radial-gradient(circle, #d7141e 30%, rgba(215, 20, 30, .3)); }
+.gs-legend .cold { background: radial-gradient(circle, #1f5fbf 30%, rgba(31, 95, 191, .3)); }
+.gs-areas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+@media (max-width: 1000px) { .gs-areas { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .gs-areas { grid-template-columns: 1fr; } }
+.gs-area { background: rgba(255, 255, 255, .86); border: 1px solid rgba(255, 255, 255, .9); border-radius: 18px; padding: 16px; box-shadow: 0 8px 24px rgba(11, 37, 69, .08); }
+.gs-area-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--lg-navy); }
+.gs-badge { width: 28px; height: 28px; border-radius: 9px; background: #d7141e; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: .9rem; }
+.gs-pict, .gs-heat { width: 100%; height: auto; display: block; }
+.gs-heat { margin-top: 8px; }
+.gs-area p { font-size: .9rem; margin-top: 8px; line-height: 1.5; }
+.gs-note { margin-top: 22px; font-size: .88rem; color: var(--lg-muted) !important; }
+.gs-grid3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .gs-grid3 { grid-template-columns: 1fr; } }
+.gs-svg text.gs-bl { font-size: 18px; font-weight: 700; fill: #0b2545; text-anchor: end; }
+.gs-svg text.gs-bv { font-size: 18px; font-weight: 800; fill: #0b2545; text-anchor: start; }
+.gs-tip-wide { margin-top: 20px; }
