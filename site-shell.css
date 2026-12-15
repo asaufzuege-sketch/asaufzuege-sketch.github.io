@@ -101,3 +101,12 @@
   .lang-icon-btn { padding: 8px 4px; }
 }
 @media (max-width: 350px) { .brand { font-size: .88rem; } }
+
+/* social profile icons */
+.social { display: flex; gap: 2px; align-items: center; margin-left: 10px; }
+.social a { display: flex; width: 34px; height: 34px; align-items: center; justify-content: center; border-radius: 10px; color: var(--navy); transition: background .2s, color .2s; }
+.social a:hover { background: rgba(11, 37, 69, .08); color: var(--red); }
+@media (max-width: 860px) { header .social { display: none; } }
+footer .social-foot { margin-left: 0; order: 2; }
+footer .social-foot a { color: rgba(255, 255, 255, .85); }
+footer .social-foot a:hover { background: rgba(255, 255, 255, .12); color: #fff; }
