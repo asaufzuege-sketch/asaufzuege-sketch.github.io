@@ -8,7 +8,7 @@ body::after { content: ""; position: fixed; inset: 0; z-index: -1; background: l
 @media (max-aspect-ratio: 1/1) { body::before { background-image: url('intro/rink-9x16.jpg'); background-position: center 40%; } }
 
 /* header */
-header, .site-header { background: rgba(255, 255, 255, 0.82) !important; backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--lg-line) !important; box-shadow: none !important; }
+header, .site-header { background: rgba(255, 255, 255, 0.38) !important; backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--lg-line) !important; box-shadow: none !important; }
 nav a, .site-nav a { color: var(--lg-ink) !important; }
 nav a:hover, .site-nav a:hover, nav a.active, .site-nav a.active { color: #d7141e !important; }
 nav a.home-link { color: #fff !important; }
@@ -24,7 +24,7 @@ nav a.home-link { color: #fff !important; }
 @media (max-width: 860px) { nav.mobile-open, .site-nav.mobile-open, nav.open, .site-nav.open { background: rgba(255, 255, 255, 0.97) !important; } }
 
 /* panels and cards become white glass */
-main, .container, .content-card, .product-card, .hub-card, .testimonial-card, .category-block, .shipping-notice,
+.legacy-main .container, .content-card, .product-card, .hub-card, .testimonial-card, .category-block, .shipping-notice,
 .content-section, .shop-section, .article-card, .app-card-mini, .feature-item, .highlight-box, .notice-box, .contact-box,
 .weiterlesen, .status-notice, .hero, .testimonial-image {
   background: rgba(255, 255, 255, 0.80) !important;
@@ -33,7 +33,7 @@ main, .container, .content-card, .product-card, .hub-card, .testimonial-card, .c
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
 header .container, .site-header .container, footer .container, .site-footer .container { background: transparent !important; box-shadow: none !important; border: 0 !important; backdrop-filter: none; }
-main .container, main .content-card, main .product-card, main .hub-card, main .testimonial-card, main .category-block, main .article-card { background: rgba(255, 255, 255, 0.86) !important; }
+.legacy-main .container, .legacy-main .content-card, .legacy-main .product-card, .legacy-main .hub-card, .legacy-main .testimonial-card, .legacy-main .category-block, .legacy-main .article-card { background: rgba(255, 255, 255, 0.86) !important; }
 .highlight-box, .notice-box, .contact-box, .weiterlesen, .status-notice, .feature-item, .app-card-mini { background: rgba(235, 243, 251, 0.92) !important; border: 1px solid rgba(31, 95, 191, 0.18) !important; }
 .article-card:hover, .product-card:hover, .testimonial-card:hover { border-color: rgba(31, 95, 191, 0.4) !important; }
 
@@ -81,3 +81,27 @@ footer h1, footer h2, footer h3, footer h4, .site-footer h3, .site-footer h4 { c
 div[style*="rgba(22,33,62,0.9)"] { background: rgba(255, 255, 255, 0.82) !important; border-bottom: 1px solid var(--lg-line) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 section[style*="rgba(15,15,30"], section[style*="rgba(22,33,62"], section[style*="rgba(15,52,96"] { background: transparent !important; }
 .app-price { color: var(--lg-navy) !important; }
+
+/* new shared header/footer on the converted pages */
+.legacy-main { display: block; padding: 34px 16px 70px; min-height: 60vh; }
+.legacy-main .legacy-inner { background: transparent !important; box-shadow: none !important; }
+a.brand, .brand span { color: var(--lg-navy) !important; }
+footer .fbrand { color: #fff !important; }
+footer nav a { color: rgba(255, 255, 255, 0.85) !important; }
+header nav.main a { color: var(--lg-ink) !important; }
+header nav.main a.active, header nav.main a:hover { color: #d7141e !important; }
+.lang-icon-btn span { color: var(--lg-navy); }
+#cookie-banner { border-radius: 16px; left: 16px !important; right: 16px !important; bottom: 16px !important; border: 1px solid var(--lg-line) !important; }
+.cookie-btn { background: var(--lg-navy) !important; color: #fff !important; }
+.cookie-text, .cookie-text a { color: var(--lg-ink) !important; }
+.cookie-text a { color: var(--lg-blue) !important; }
+.shop-section, .content-section { background: transparent !important; box-shadow: none !important; backdrop-filter: none !important; border: 0 !important; }
+.lang-icon-btn #lang-code { margin-left: 4px; }
+
+/* let the rink landscape show through from top to bottom */
+.legacy-main section, .legacy-main .hero, .legacy-main .legacy-inner, .legacy-main .page-shell { background: transparent !important; box-shadow: none !important; border: 0 !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+.legacy-main .container { background: rgba(255, 255, 255, 0.60) !important; border: 1px solid rgba(255, 255, 255, 0.7) !important; border-radius: 22px !important; backdrop-filter: blur(8px) !important; -webkit-backdrop-filter: blur(8px) !important; }
+.legacy-main .container .container, .legacy-main .hero .container { background: transparent !important; border: 0 !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+.legacy-main .hero h1, .legacy-main .hero .page-title { text-shadow: 0 2px 18px rgba(255, 255, 255, 0.9); }
+.legacy-main .hero p { color: var(--lg-ink) !important; text-shadow: 0 1px 10px rgba(255, 255, 255, 0.9); }
+.legacy-main .content-card, .legacy-main .product-card, .legacy-main .hub-card, .legacy-main .testimonial-card, .legacy-main .category-block, .legacy-main .article-card { background: rgba(255, 255, 255, 0.78) !important; }

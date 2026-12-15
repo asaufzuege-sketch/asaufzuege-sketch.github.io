@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"/>
-<script src="i18n.js"></script>
+<script src="lang.js"></script><script src="i18n.js"></script>
 <meta content="index, follow" name="robots"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Vergleiche SmartHockey Pro, Light und Inline mit Play-Store-Links, QR-Codes und aktueller Preisübersicht für Teams und Trainer." name="description"/>
@@ -14,161 +14,87 @@
 <link href="Favicon%20Website%20Tatze.ico" rel="shortcut icon" type="image/x-icon"/>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5732672425319405"></script>
 <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background: url('ice-bg.jpg') center center / cover no-repeat fixed; background-color: #0a1628; color: #e0e0e0; line-height: 1.6; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        header { background: linear-gradient(135deg, rgba(26,26,46,0.85) 0%, rgba(22,33,62,0.85) 100%); padding: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.3); position: sticky; top: 0; z-index: 100; }
-        header .container { display: flex; justify-content: flex-start; align-items: center; flex-wrap: wrap; gap: 20px; }
-        .logo { font-size: 1.8rem; font-weight: bold; color: #fff; display: flex; align-items: center; gap: 10px; }
-        .logo-img { height: 45px; width: auto; filter: brightness(0) invert(1); }
-        nav { display: flex; gap: 30px; align-items: center; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
-        nav a { color: #e0e0e0; text-decoration: none; transition: color 0.3s; font-weight: 500; font-size: 1.1rem; }
-        nav a:hover { color: #2563eb; }
-        nav a.active { color: #2563eb; }
-        .hero { background: linear-gradient(135deg, rgba(10,22,40,0.9) 0%, rgba(15,52,96,0.85) 100%); padding: 60px 0 40px; text-align: center; }
-        .hero h1 { font-size: 2.5rem; color: #fff; margin-bottom: 10px; }
-        .hero .app-hero-icon { width: 100px; height: 100px; border-radius: 20px; margin-bottom: 20px; box-shadow: 0 8px 30px rgba(37,99,235,0.4); }
-        .hero p { font-size: 1.1rem; color: #a0b0c0; max-width: 700px; margin: 0 auto; }
-        .content-section { padding: 60px 0; }
-        .content-card { background: linear-gradient(135deg, rgba(22,33,62,0.85) 0%, rgba(15,52,96,0.85) 100%); border-radius: 15px; padding: 40px; margin-bottom: 30px; border: 2px solid #2a2a3e; box-shadow: 0 5px 20px rgba(0,0,0,0.3); }
-        .content-card h2 { color: #2563eb; font-size: 1.8rem; margin-bottom: 20px; }
-        .content-card h3 { color: #60a0e0; font-size: 1.3rem; margin: 20px 0 10px; }
-        .content-card p { margin-bottom: 15px; color: #c0ccd8; line-height: 1.8; }
-        .content-card ul { margin: 10px 0 20px 20px; }
-        .content-card ul li { margin-bottom: 8px; color: #c0ccd8; line-height: 1.7; }
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0; }
-        .feature-item { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 20px; }
-        .feature-item h4 { color: #2563eb; margin-bottom: 8px; }
-        .feature-item p { margin: 0; font-size: 0.95rem; }
-        .status-notice { background: rgba(37,99,235,0.15); border: 2px solid #2563eb; border-radius: 10px; padding: 20px; margin: 20px 0; text-align: center; }
-        .status-notice p { color: #e0e0e0; font-size: 1.1rem; margin: 0; }
-        .btn { display: inline-block; padding: 12px 30px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; transition: background-color 0.3s, transform 0.2s; text-align: center; }
-        .btn:hover { background-color: #1d4ed8; transform: scale(1.05); }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
-        .comparison-table th, .comparison-table td { padding: 12px 16px; text-align: center; border: 1px solid #2a2a3e; }
-        .comparison-table th { background: rgba(37,99,235,0.2); color: #60a0e0; font-weight: 600; font-size: 1rem; }
-        .comparison-table tr:nth-child(even) { background: rgba(255,255,255,0.03); }
-        .comparison-table td:first-child { text-align: left; font-weight: 500; color: #c0ccd8; }
-        .apps-mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 20px 0; }
-        .app-card-mini { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 25px; text-align: center; display: flex; flex-direction: column; }
-        .app-card-mini img { width: 70px; height: 70px; border-radius: 14px; margin: 0 auto 15px auto; display: block; }
-        .app-card-mini h3 { color: #fff; margin-bottom: 10px; }
-        .app-card-mini p { font-size: 0.95rem; color: #a0b0c0; margin-bottom: 15px; flex: 1; }
-        .app-card-mini .btn { margin-top: 10px; }
-        .app-price { padding: 6px 12px; border-radius: 999px; color: #fff; font-weight: 700; margin: 0 auto 14px; min-height: 34px; display: inline-flex; align-items: center; justify-content: center; text-align: center; }
-        .play-badge-link { display: inline-flex; align-items: center; justify-content: center; margin: 0 auto; }
-        .play-badge { height: 52px; width: auto; display: block; }
-        .comparison-table .play-badge-link { margin: 0 auto; }
-        footer { background: linear-gradient(135deg, rgba(26,26,46,0.95) 0%, rgba(22,33,62,0.95) 100%); padding: 30px 0; text-align: center; color: #a0a0a0; border-top: 1px solid #2a2a3e; margin-top: 40px; }
-        footer p { margin-bottom: 8px; }
-        footer a { color: #a0a0a0; text-decoration: none; }
-        footer a:hover { color: #2563eb; }
-        @media (max-width: 768px) { nav { gap: 15px; } .hero h1 { font-size: 1.8rem; } .content-card { padding: 25px; } .comparison-table { font-size: 0.85rem; } .comparison-table th, .comparison-table td { padding: 8px; } }
-            /* Google Translate – banner ausblenden */
-        .goog-te-banner-frame { display: none !important; }
-        body { top: 0 !important; position: static !important; }
-        /* Language Switcher */
-        #google_translate_element { position: absolute; left: -9999px; top: -9999px; visibility: hidden; }
-        .lang-switcher { position: relative; padding-left: 12px; flex-shrink: 0; }
-        .lang-icon-btn { background: none; border: none; cursor: pointer; color: #e0e0e0; display: flex; align-items: center; padding: 6px; border-radius: 8px; transition: background 0.2s; }
-        .lang-icon-btn:hover { background: rgba(255,255,255,0.1); }
-        .lang-dropdown { display: none; position: absolute; right: 0; top: calc(100% + 8px); background: rgba(15,25,50,0.97); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; min-width: 150px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); z-index: 9999; overflow: hidden; }
-        .lang-dropdown.open { display: block; }
-        .lang-dropdown a { display: block; padding: 10px 18px; color: #e0e0e0; text-decoration: none; font-size: 0.92rem; transition: background 0.15s, color 0.15s; }
-        .lang-dropdown a:hover { background: rgba(37,99,235,0.25); color: #fff; }
-        .lang-dropdown a.active-lang { color: #2563eb; font-weight: 600; }
-        .goog-te-gadget-simple { background: transparent !important; border: none !important; }
-        .goog-te-menu-value { color: white !important; }
-        .goog-te-menu-value span { color: white !important; }
-        /* Accordion / Aufklappbar */
-        .accordion { border: 1px solid rgba(37,99,235,0.35); border-radius: 12px; overflow: hidden; margin: 24px 0; }
-        .accordion-header { width: 100%; background: rgba(37,99,235,0.12); border: none; cursor: pointer; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; color: #e0e0e0; font-size: 1.05rem; font-weight: 600; text-align: left; transition: background 0.2s; }
-        .accordion-header:hover { background: rgba(37,99,235,0.22); }
-        .accordion-header .acc-icon { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: rgba(37,99,235,0.25); display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
-        .accordion-header.open .acc-icon { transform: rotate(180deg); }
-        .accordion-body { display: none; padding: 24px 22px; border-top: 1px solid rgba(37,99,235,0.2); }
-        .accordion-body.open { display: block; }
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-        .stats-col { text-align: center; }
-        .stats-col h4 { color: #60a0e0; font-size: 1rem; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid rgba(37,99,235,0.25); text-align: center; }
-        .stats-col ul { list-style: none; margin: 0; padding: 0; }
-        .stats-col ul li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .stats-col ul li:last-child { border-bottom: none; }
-        .stat-name { color: #c0ccd8; font-weight: 500; font-size: 0.95rem; text-align: center; }
-        .stat-desc { color: #7a90a8; font-size: 0.82rem; margin-top: 2px; text-align: center; }
-        .acc-section-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #2563eb; font-weight: 700; margin: 18px 0 8px; text-align: center; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.hero { background: linear-gradient(135deg, rgba(10,22,40,0.9) 0%, rgba(15,52,96,0.85) 100%); padding: 60px 0 40px; text-align: center; }
+.hero h1 { font-size: 2.5rem; color: #fff; margin-bottom: 10px; }
+.hero .app-hero-icon { width: 100px; height: 100px; border-radius: 20px; margin-bottom: 20px; box-shadow: 0 8px 30px rgba(37,99,235,0.4); }
+.hero p { font-size: 1.1rem; color: #a0b0c0; max-width: 700px; margin: 0 auto; }
+.content-section { padding: 60px 0; }
+.content-card { background: linear-gradient(135deg, rgba(22,33,62,0.85) 0%, rgba(15,52,96,0.85) 100%); border-radius: 15px; padding: 40px; margin-bottom: 30px; border: 2px solid #2a2a3e; box-shadow: 0 5px 20px rgba(0,0,0,0.3); }
+.content-card h2 { color: #2563eb; font-size: 1.8rem; margin-bottom: 20px; }
+.content-card h3 { color: #60a0e0; font-size: 1.3rem; margin: 20px 0 10px; }
+.content-card p { margin-bottom: 15px; color: #c0ccd8; line-height: 1.8; }
+.content-card ul { margin: 10px 0 20px 20px; }
+.content-card ul li { margin-bottom: 8px; color: #c0ccd8; line-height: 1.7; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0; }
+.feature-item { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 20px; }
+.feature-item h4 { color: #2563eb; margin-bottom: 8px; }
+.feature-item p { margin: 0; font-size: 0.95rem; }
+.status-notice { background: rgba(37,99,235,0.15); border: 2px solid #2563eb; border-radius: 10px; padding: 20px; margin: 20px 0; text-align: center; }
+.status-notice p { color: #e0e0e0; font-size: 1.1rem; margin: 0; }
+.btn { display: inline-block; padding: 12px 30px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; transition: background-color 0.3s, transform 0.2s; text-align: center; }
+.btn:hover { background-color: #1d4ed8; transform: scale(1.05); }
+.comparison-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+.comparison-table th, .comparison-table td { padding: 12px 16px; text-align: center; border: 1px solid #2a2a3e; }
+.comparison-table th { background: rgba(37,99,235,0.2); color: #60a0e0; font-weight: 600; font-size: 1rem; }
+.comparison-table tr:nth-child(even) { background: rgba(255,255,255,0.03); }
+.comparison-table td:first-child { text-align: left; font-weight: 500; color: #c0ccd8; }
+.apps-mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 20px 0; }
+.app-card-mini { background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.3); border-radius: 10px; padding: 25px; text-align: center; display: flex; flex-direction: column; }
+.app-card-mini img { width: 70px; height: 70px; border-radius: 14px; margin: 0 auto 15px auto; display: block; }
+.app-card-mini h3 { color: #fff; margin-bottom: 10px; }
+.app-card-mini p { font-size: 0.95rem; color: #a0b0c0; margin-bottom: 15px; flex: 1; }
+.app-card-mini .btn { margin-top: 10px; }
+.app-price { padding: 6px 12px; border-radius: 999px; color: #fff; font-weight: 700; margin: 0 auto 14px; min-height: 34px; display: inline-flex; align-items: center; justify-content: center; text-align: center; }
+.play-badge-link { display: inline-flex; align-items: center; justify-content: center; margin: 0 auto; }
+.play-badge { height: 52px; width: auto; display: block; }
+.comparison-table .play-badge-link { margin: 0 auto; }
+        @media (max-width: 768px) {
+.hero h1 { font-size: 1.8rem; }
+.content-card { padding: 25px; }
+.comparison-table { font-size: 0.85rem; }
+.comparison-table th, .comparison-table td { padding: 8px; } }
+.accordion { border: 1px solid rgba(37,99,235,0.35); border-radius: 12px; overflow: hidden; margin: 24px 0; }
+.accordion-header { width: 100%; background: rgba(37,99,235,0.12); border: none; cursor: pointer; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; color: #e0e0e0; font-size: 1.05rem; font-weight: 600; text-align: left; transition: background 0.2s; }
+.accordion-header:hover { background: rgba(37,99,235,0.22); }
+.accordion-header .acc-icon { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: rgba(37,99,235,0.25); display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
+.accordion-header.open .acc-icon { transform: rotate(180deg); }
+.accordion-body { display: none; padding: 24px 22px; border-top: 1px solid rgba(37,99,235,0.2); }
+.accordion-body.open { display: block; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.stats-col { text-align: center; }
+.stats-col h4 { color: #60a0e0; font-size: 1rem; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid rgba(37,99,235,0.25); text-align: center; }
+.stats-col ul { list-style: none; margin: 0; padding: 0; }
+.stats-col ul li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.stats-col ul li:last-child { border-bottom: none; }
+.stat-name { color: #c0ccd8; font-weight: 500; font-size: 0.95rem; text-align: center; }
+.stat-desc { color: #7a90a8; font-size: 0.82rem; margin-top: 2px; text-align: center; }
+.acc-section-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #2563eb; font-weight: 700; margin: 18px 0 8px; text-align: center; }
         </style>
-<link href="legacy-light.css" rel="stylesheet"/>
+<link href="site-shell.css" rel="stylesheet"/><link href="legacy-light.css" rel="stylesheet"/>
 </head>
-<body>
-<header>
+<body><header>
 <div class="container">
-<div class="logo">
-<img alt="SmartHockey Products" class="logo-img" src="logo.png"/>
-<span>SmartHockey Products</span>
-</div>
-<nav>
-<a href="index.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M8 0L0 6v10h6v-6h4v6h6V6L8 0z"></path></svg>Home</a>
-<a class="active" href="app-comparison.html"><svg fill="white" height="16" style="vertical-align:middle;margin-right:4px;" viewbox="0 0 16 16" width="16"><path d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm6 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0z" fill-rule="evenodd"></path></svg>Apps</a>
-<a href="shop.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H13.5a.5.5 0 0 1 .491.592l-1.5 7A.5.5 0 0 1 12 12H5a.5.5 0 0 1-.491-.408L3.01 4H.5a.5.5 0 0 1-.5-.5zM3.325 5l1.2 6h7.95l1.286-6zM5 14a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Shop</a>
-<a href="testimonials.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.283.95l-3.523 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"></path></svg>Testimonials</a>
-<a href="ressourcen.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/></svg>Ressourcen</a>
-<a href="coaching-tipps.html"><svg fill="white" height="16" width="16" viewbox="0 0 16 16" style="vertical-align:middle;margin-right:4px;"><path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814zm-9.44 9.604a1.5 1.5 0 0 0 1.5-1.5V11h-1.5A1.5 1.5 0 0 0 2.812 12.5v1.5h1.5z"/></svg>Blog</a>
+<a class="brand" href="index.html"><img alt="" src="logo.png"/><span>SmartHockey</span></a>
+<nav class="main" id="main-nav">
+<a data-i18n="nav.home" href="index.html">Home</a>
+<a class="active" data-i18n="nav.apps" href="app-comparison.html">Apps</a>
+<a data-i18n="nav.shop" href="shop.html">Shop</a>
+<a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
 </nav>
-<!-- Google Translate Widget -->
+<button aria-label="Menü öffnen" class="burger-btn" data-i18n-attr="aria-label:menu" id="burger-btn" onclick="document.getElementById('main-nav').classList.toggle('mobile-open')">☰</button>
 <div class="lang-switcher" id="lang-switcher">
-  <button class="lang-icon-btn" id="lang-icon-btn" aria-label="Sprache wählen" title="Sprache wählen" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="12" cy="12" r="10"/>
-      <line x1="2" y1="12" x2="22" y2="12"/>
-      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-    </svg>
-  </button>
-  <div class="lang-dropdown" id="lang-dropdown">
-    <a href="#" onclick="setLang('de');return false;">🇩🇪 Deutsch</a>
-    <a href="#" onclick="setLang('en');return false;">🇬🇧 English</a>
-    <a href="#" onclick="setLang('fr');return false;">🇫🇷 Français</a>
-    <a href="#" onclick="setLang('ru');return false;">🇷🇺 Русский</a>
-    <a href="#" onclick="setLang('cs');return false;">🇨🇿 Čeština</a>
-    <a href="#" onclick="setLang('sv');return false;">🇸🇪 Svenska</a>
-    <a href="#" onclick="setLang('fi');return false;">🇫🇮 Suomi</a>
-  </div>
+<button aria-label="Sprache wählen" class="lang-icon-btn" data-i18n-attr="aria-label:lang.title;title:lang.title" id="lang-icon-btn" onclick="document.getElementById('lang-dropdown').classList.toggle('open');event.stopPropagation();" title="Sprache wählen">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><circle cx="12" cy="12" r="10"></circle><line x1="2" x2="22" y1="12" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span id="lang-code">DE</span>
+</button>
+<div class="lang-dropdown" id="lang-dropdown"></div>
 </div>
-<!-- Google Translate (hidden engine) -->
-<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;"></div>
-<script>
-function googleTranslateElementInit(){
-  new google.translate.TranslateElement({
-    pageLanguage:'de',
-    includedLanguages:'de,en,fr,ru,sv,fi,es',
-    layout:google.translate.TranslateElement.InlineLayout.SIMPLE,
-    autoDisplay:false
-  },'google_translate_element');
-}
-function setLang(lang){
-  var sel=document.querySelector('#google_translate_element select');
-  if(sel){
-    sel.value=lang;
-    sel.dispatchEvent(new Event('change'));
-  } else {
-    // fallback: use cookie approach
-    document.cookie='googtrans=/auto/'+lang+';path=/;domain=.'+window.location.hostname;
-    location.reload();
-  }
-  document.getElementById('lang-dropdown').classList.remove('open');
-}
-document.addEventListener('click',function(e){
-  var d=document.getElementById('lang-dropdown');
-  if(d && !document.getElementById('lang-switcher').contains(e.target)) d.classList.remove('open');
-});
-// Hide Google top bar
-var s=document.createElement('style');
-s.textContent='.goog-te-banner-frame{display:none!important;}body{top:0!important;}';
-document.head.appendChild(s);
-</script>
-<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </div>
-</header>
+<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;"></div></header><main class="legacy-main">
+
 <div class="hero">
 <div class="container">
 <h1>
@@ -195,8 +121,6 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 </div>
 <section class="content-section">
 <div class="container">
-
-
 <div class="content-card">
 <h2>SmartHockey App-Vergleich</h2>
 <p>SmartHockey Products bietet drei verschiedene Anwendungen an, die jeweils für einen bestimmten Typ von Hockeyspieler und Team entwickelt wurden. Egal ob du ein Elite-Trainer bist, der mehrere professionelle Teams betreut, ein Freizeitspieler, der persönliche Statistiken verfolgen möchte, oder ein Inline-Hockey-Enthusiast – es gibt eine SmartHockey App, die speziell für deine Bedürfnisse entwickelt wurde.</p>
@@ -225,132 +149,126 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <tr><td>Sportart</td><td>Eishockey</td><td>Eishockey</td><td>Inline-Hockey</td></tr>
 <tr><td>Preis</td><td>5 USD / Jahr</td><td>Kostenlos</td><td>1 USD</td></tr>
 <tr><td>Ideal für</td><td>Scouts, Teammanager und Trainer</td><td>Trainer und Spieler</td><td>Teammanager, Trainer und Spieler</td></tr>
-<tr><td><strong>Im Play Store laden</strong></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a></td></tr><tr><td><strong>Details</strong></td><td><a href="app-pro.html" class="btn" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Pro kennenlernen</a></td><td><a href="app-light.html" class="btn" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Light ansehen</a></td><td><a href="app-inline.html" class="btn" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Inline ansehen</a></td></tr>
+<tr><td><strong>Im Play Store laden</strong></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a></td><td><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a></td></tr><tr><td><strong>Details</strong></td><td><a class="btn" href="app-pro.html" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Pro kennenlernen</a></td><td><a class="btn" href="app-light.html" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Light ansehen</a></td><td><a class="btn" href="app-inline.html" style="padding:8px 18px;font-size:0.9rem;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Inline ansehen</a></td></tr>
 </tbody>
 </table>
 </div>
-
 <!-- Accordion: Erfasste Statistiken in der Saison-Übersicht -->
 <div class="accordion" id="acc-season-stats">
-  <button class="accordion-header" id="acc-season-stats-header" aria-expanded="false" aria-controls="acc-season-stats-body" onclick="toggleAccordion(this)">
-    <span>📊 Erfasste Statistiken in der Saison-Übersicht</span>
-    <span class="acc-icon" aria-hidden="true">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 4.5l5 5 5-5" stroke="#60a0e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </span>
-  </button>
-  <div class="accordion-body" id="acc-season-stats-body" role="region" aria-labelledby="acc-season-stats-header" style="text-align:center;">
-    <p style="color:#a0b0c0;margin-bottom:20px;font-size:0.95rem;text-align:center;">Die Saison-Übersicht fasst für jedes Saisonspiel die wichtigsten Daten zusammen und zeigt sie kumuliert über die gesamte Saison. Hier siehst du, welche Statistiken jede App dabei erfasst:</p>
-    <div class="stats-grid">
-
-      <!-- Pro -->
-      <div class="stats-col">
-        <h4>SmartHockey Pro</h4>
-        <p class="acc-section-label">Spieler-Statistiken</p>
-        <ul>
-          <li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
-          <li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
-          <li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
-          <li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
-          <li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
-          <li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
-          <li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
-          <li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
-          <li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
-          <li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
-          <li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
-          <li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
-          <li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
-          <li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
-          <li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
-          <li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
-          <li><span class="stat-name">SF/min</span><span class="stat-desc">Shots For pro Minute Eiszeit (offensive Präsenz)</span></li>
-          <li><span class="stat-name">SA/min</span><span class="stat-desc">Shots Against pro Minute Eiszeit (defensive Präsenz, niedriger = besser)</span></li>
-          <li><span class="stat-name">Shot Share %</span><span class="stat-desc">Puckbesitz-Kennzahl (&gt;50 % = Team dominiert bei Eiszeit)</span></li>
-          <li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
-          <li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
-          <li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
-        </ul>
-        <p class="acc-section-label">Goalie-Statistiken (exklusiv Pro)</p>
-        <ul>
-          <li><span class="stat-name">Games</span><span class="stat-desc">Vom Goalie gespielte Spiele</span></li>
-          <li><span class="stat-name">MIN</span><span class="stat-desc">Gespielte Minuten (MM:SS)</span></li>
-          <li><span class="stat-name">GA</span><span class="stat-desc">Goals Against – Gegentore</span></li>
-          <li><span class="stat-name">SA</span><span class="stat-desc">Shots Against – Schüsse aufs eigene Tor</span></li>
-          <li><span class="stat-name">SV</span><span class="stat-desc">Saves – gehaltene Schüsse (SA − GA)</span></li>
-          <li><span class="stat-name">Sv%</span><span class="stat-desc">Fangquote: SV ÷ SA (höher = besser; Elite ≥ 92 %)</span></li>
-          <li><span class="stat-name">GAA</span><span class="stat-desc">Gegentorschnitt pro 60 Min (niedriger = besser; Elite ≤ 2.00)</span></li>
-          <li><span class="stat-name">SO</span><span class="stat-desc">Shutouts – Spiele ohne Gegentor</span></li>
-          <li><span class="stat-name">Goal Value</span><span class="stat-desc">Invertierte Gegnerwichtung – Tore gegen schwache Gegner zählen härter</span></li>
-          <li><span class="stat-name">MVP</span><span class="stat-desc">Rang im Goalie-MVP-Ranking</span></li>
-          <li><span class="stat-name">MVP Points</span><span class="stat-desc">Sv% × Eiszeit-Konfidenz − Goal Value/Spiel + Spielbonus</span></li>
-        </ul>
-      </div>
-
-      <!-- Light -->
-      <div class="stats-col">
-        <h4>SmartHockey Light</h4>
-        <p class="acc-section-label">Spieler-Statistiken</p>
-        <ul>
-          <li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
-          <li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
-          <li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
-          <li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
-          <li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
-          <li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
-          <li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
-          <li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
-          <li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
-          <li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
-          <li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
-          <li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
-          <li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
-          <li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
-          <li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
-          <li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
-          <li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
-          <li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
-          <li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
-        </ul>
-        <p class="acc-section-label" style="color:#7a90a8;">Goalie-Statistiken</p>
-        <p style="color:#7a90a8;font-size:0.88rem;text-align:center;">❌ Nicht verfügbar (nur in SmartHockey Pro)</p>
-      </div>
-
-      <!-- Inline -->
-      <div class="stats-col">
-        <h4>SmartHockey Inline</h4>
-        <p class="acc-section-label">Spieler-Statistiken</p>
-        <ul>
-          <li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
-          <li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
-          <li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
-          <li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
-          <li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
-          <li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
-          <li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
-          <li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
-          <li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
-          <li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
-          <li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
-          <li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
-          <li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
-          <li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
-          <li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
-          <li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
-          <li><span class="stat-name">SF/min</span><span class="stat-desc">Shots For pro Minute Eiszeit (offensive Präsenz)</span></li>
-          <li><span class="stat-name">SA/min</span><span class="stat-desc">Shots Against pro Minute Eiszeit (defensive Präsenz, niedriger = besser)</span></li>
-          <li><span class="stat-name">Shot Share %</span><span class="stat-desc">Puckbesitz-Kennzahl (&gt;50 % = Team dominiert bei Eiszeit)</span></li>
-          <li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
-          <li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
-          <li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
-        </ul>
-        <p class="acc-section-label" style="color:#7a90a8;">Goalie-Statistiken</p>
-        <p style="color:#7a90a8;font-size:0.88rem;text-align:center;">❌ Nicht verfügbar (nur in SmartHockey Pro)</p>
-      </div>
-
-    </div>
-  </div>
+<button aria-controls="acc-season-stats-body" aria-expanded="false" class="accordion-header" id="acc-season-stats-header" onclick="toggleAccordion(this)">
+<span>📊 Erfasste Statistiken in der Saison-Übersicht</span>
+<span aria-hidden="true" class="acc-icon">
+<svg fill="none" height="14" viewbox="0 0 14 14" width="14"><path d="M2 4.5l5 5 5-5" stroke="#60a0e0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</span>
+</button>
+<div aria-labelledby="acc-season-stats-header" class="accordion-body" id="acc-season-stats-body" role="region" style="text-align:center;">
+<p style="color:#a0b0c0;margin-bottom:20px;font-size:0.95rem;text-align:center;">Die Saison-Übersicht fasst für jedes Saisonspiel die wichtigsten Daten zusammen und zeigt sie kumuliert über die gesamte Saison. Hier siehst du, welche Statistiken jede App dabei erfasst:</p>
+<div class="stats-grid">
+<!-- Pro -->
+<div class="stats-col">
+<h4>SmartHockey Pro</h4>
+<p class="acc-section-label">Spieler-Statistiken</p>
+<ul>
+<li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
+<li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
+<li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
+<li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
+<li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
+<li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
+<li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
+<li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
+<li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
+<li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
+<li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
+<li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
+<li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
+<li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
+<li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
+<li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
+<li><span class="stat-name">SF/min</span><span class="stat-desc">Shots For pro Minute Eiszeit (offensive Präsenz)</span></li>
+<li><span class="stat-name">SA/min</span><span class="stat-desc">Shots Against pro Minute Eiszeit (defensive Präsenz, niedriger = besser)</span></li>
+<li><span class="stat-name">Shot Share %</span><span class="stat-desc">Puckbesitz-Kennzahl (&gt;50 % = Team dominiert bei Eiszeit)</span></li>
+<li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
+<li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
+<li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
+</ul>
+<p class="acc-section-label">Goalie-Statistiken (exklusiv Pro)</p>
+<ul>
+<li><span class="stat-name">Games</span><span class="stat-desc">Vom Goalie gespielte Spiele</span></li>
+<li><span class="stat-name">MIN</span><span class="stat-desc">Gespielte Minuten (MM:SS)</span></li>
+<li><span class="stat-name">GA</span><span class="stat-desc">Goals Against – Gegentore</span></li>
+<li><span class="stat-name">SA</span><span class="stat-desc">Shots Against – Schüsse aufs eigene Tor</span></li>
+<li><span class="stat-name">SV</span><span class="stat-desc">Saves – gehaltene Schüsse (SA − GA)</span></li>
+<li><span class="stat-name">Sv%</span><span class="stat-desc">Fangquote: SV ÷ SA (höher = besser; Elite ≥ 92 %)</span></li>
+<li><span class="stat-name">GAA</span><span class="stat-desc">Gegentorschnitt pro 60 Min (niedriger = besser; Elite ≤ 2.00)</span></li>
+<li><span class="stat-name">SO</span><span class="stat-desc">Shutouts – Spiele ohne Gegentor</span></li>
+<li><span class="stat-name">Goal Value</span><span class="stat-desc">Invertierte Gegnerwichtung – Tore gegen schwache Gegner zählen härter</span></li>
+<li><span class="stat-name">MVP</span><span class="stat-desc">Rang im Goalie-MVP-Ranking</span></li>
+<li><span class="stat-name">MVP Points</span><span class="stat-desc">Sv% × Eiszeit-Konfidenz − Goal Value/Spiel + Spielbonus</span></li>
+</ul>
 </div>
-
+<!-- Light -->
+<div class="stats-col">
+<h4>SmartHockey Light</h4>
+<p class="acc-section-label">Spieler-Statistiken</p>
+<ul>
+<li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
+<li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
+<li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
+<li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
+<li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
+<li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
+<li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
+<li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
+<li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
+<li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
+<li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
+<li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
+<li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
+<li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
+<li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
+<li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
+<li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
+<li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
+<li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
+</ul>
+<p class="acc-section-label" style="color:#7a90a8;">Goalie-Statistiken</p>
+<p style="color:#7a90a8;font-size:0.88rem;text-align:center;">❌ Nicht verfügbar (nur in SmartHockey Pro)</p>
+</div>
+<!-- Inline -->
+<div class="stats-col">
+<h4>SmartHockey Inline</h4>
+<p class="acc-section-label">Spieler-Statistiken</p>
+<ul>
+<li><span class="stat-name">Games</span><span class="stat-desc">Anzahl gespielter Spiele</span></li>
+<li><span class="stat-name">Goals</span><span class="stat-desc">Erzielte Tore</span></li>
+<li><span class="stat-name">Assists</span><span class="stat-desc">Torvorlagen</span></li>
+<li><span class="stat-name">Points</span><span class="stat-desc">Goals + Assists</span></li>
+<li><span class="stat-name">+/-</span><span class="stat-desc">Tore für vs. gegen das Team während der Eiszeit des Spielers</span></li>
+<li><span class="stat-name">Ø +/-</span><span class="stat-desc">Durchschnittliches +/- pro Spiel</span></li>
+<li><span class="stat-name">Shots</span><span class="stat-desc">Torschüsse aufs gegnerische Tor</span></li>
+<li><span class="stat-name">Shots/Game</span><span class="stat-desc">Schüsse pro Spiel</span></li>
+<li><span class="stat-name">Shots %</span><span class="stat-desc">Trefferquote: Goals ÷ Shots</span></li>
+<li><span class="stat-name">Goals/Game</span><span class="stat-desc">Tore pro Spiel</span></li>
+<li><span class="stat-name">Points/Game</span><span class="stat-desc">Punkte pro Spiel</span></li>
+<li><span class="stat-name">Penalty</span><span class="stat-desc">Strafminuten</span></li>
+<li><span class="stat-name">Goal Value</span><span class="stat-desc">Gewichtete Torqualität (starke Gegner zählen mehr)</span></li>
+<li><span class="stat-name">FaceOffs</span><span class="stat-desc">Bullys insgesamt</span></li>
+<li><span class="stat-name">FaceOffs Won</span><span class="stat-desc">Gewonnene Bullys</span></li>
+<li><span class="stat-name">FaceOffs %</span><span class="stat-desc">Bully-Erfolgsquote</span></li>
+<li><span class="stat-name">SF/min</span><span class="stat-desc">Shots For pro Minute Eiszeit (offensive Präsenz)</span></li>
+<li><span class="stat-name">SA/min</span><span class="stat-desc">Shots Against pro Minute Eiszeit (defensive Präsenz, niedriger = besser)</span></li>
+<li><span class="stat-name">Shot Share %</span><span class="stat-desc">Puckbesitz-Kennzahl (&gt;50 % = Team dominiert bei Eiszeit)</span></li>
+<li><span class="stat-name">Time</span><span class="stat-desc">Gespielte Eiszeit (MM:SS)</span></li>
+<li><span class="stat-name">MVP</span><span class="stat-desc">Rang im MVP-Ranking (1 = wertvollster Spieler)</span></li>
+<li><span class="stat-name">MVP Points</span><span class="stat-desc">KI-gestützte Gesamtwertung</span></li>
+</ul>
+<p class="acc-section-label" style="color:#7a90a8;">Goalie-Statistiken</p>
+<p style="color:#7a90a8;font-size:0.88rem;text-align:center;">❌ Nicht verfügbar (nur in SmartHockey Pro)</p>
+</div>
+</div>
+</div>
+</div>
 <h2>Detaillierte App-Profile</h2>
 <div class="apps-mini-grid">
 <div class="app-card-mini">
@@ -359,7 +277,7 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <p>Die ultimative Profi-Lösung für ambitionierte Eishockey-Teams und Trainer. Multi-Team-Management, umfassende Exportfunktionen und exklusive Season-Goalie-Statistik.</p>
 <div class="app-price" style="background:rgba(37,99,235,0.18);">5 USD / Jahr</div>
 <div style="height:180px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;"><img alt="QR-Code zu SmartHockey Pro im Google Play Store" src="qr-pro.svg" style="width:min(100%,150px);height:auto;margin:0 auto;display:block;border-radius:18px;"/></div>
-<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
 <a class="btn" href="app-pro.html" style="margin-top:10px;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Mehr erfahren</a>
 </div>
 <div class="app-card-mini">
@@ -368,7 +286,7 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <p>Die perfekte Einstiegslösung für Einzelspieler und kleine Eishockey-Teams. Einfach, effektiv und mit Fokus auf schnelle Datenerfassung.</p>
 <div class="app-price" style="background:rgba(125,211,252,0.18);">Kostenlos</div>
 <div style="height:180px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;"><img alt="QR-Code zu SmartHockey Light im Google Play Store" src="qr-light.svg" style="width:min(100%,150px);height:auto;margin:0 auto;display:block;border-radius:18px;"/></div>
-<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
 <a class="btn" href="app-light.html" style="margin-top:10px;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Mehr erfahren</a>
 </div>
 <div class="app-card-mini">
@@ -377,7 +295,7 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <p>Die umfassende Lösung für Inline- und Rollerhockey-Spieler. Verfolge persönliche Statistiken, analysiere deine Entwicklung und optimiere dein Spiel im Turnier- und Saisonalltag.</p>
 <div class="app-price" style="background:rgba(34,197,94,0.18);">1 USD</div>
 <div style="height:180px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;"><img alt="QR-Code zu SmartHockey Inline im Google Play Store" src="qr-inline.svg" style="width:min(100%,150px);height:auto;margin:0 auto;display:block;border-radius:18px;"/></div>
-<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
 <a class="btn" href="app-inline.html" style="margin-top:10px;background:rgba(37,99,235,0.2);border:1px solid #2563eb;">Mehr erfahren</a>
 </div>
 </div>
@@ -410,52 +328,59 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <p>Wenn du ein ernsthafter Trainer oder Teammanager bist, der die leistungsstärksten verfügbaren Funktionen möchte, ist <strong>SmartHockey Pro</strong> die richtige Wahl. Die erweiterten Analysen, das Multi-Team-Management, die Export-Funktionen und die exklusive <strong>Season-Goalie-Statistik</strong> machen es zum idealen Werkzeug für professionelles Coaching. Die Pro-Version ist jetzt regulär im Google Play Store verfügbar und kostet 5 USD pro Jahr.</p>
 <p>Alle drei Apps sind von SmartHockey Products entwickelt worden und ergänzen unsere Ratgeberinhalte für Statistik, Training und Spielanalyse. Spieldaten werden lokal im Browser gespeichert; weiterführende Inhalte findest du auch im <a href="ressourcen.html">Ressourcen-Hub</a>, in der  und in den <a href="faq.html">FAQ</a>.</p>
 </div>
-
-
-
-
-
 </div>
 <section style="padding:40px 0;text-align:center;background:rgba(15,52,96,0.7);">
-  <div class="container">
-    <h2 style="color:#fff;font-size:1.6rem;margin-bottom:15px;">Mehr über die passende SmartHockey Variante</h2>
-    <p style="color:#c0ccd8;max-width:680px;margin:0 auto 25px;font-size:1.05rem;">
+<div class="container">
+<h2 style="color:#fff;font-size:1.6rem;margin-bottom:15px;">Mehr über die passende SmartHockey Variante</h2>
+<p style="color:#c0ccd8;max-width:680px;margin:0 auto 25px;font-size:1.05rem;">
       Lade jede App direkt im Google Play Store herunter oder lies vorher die Detailseiten für Funktionen, Zielgruppen und Einsatzszenarien.
     </p>
-    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
-      <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
-      <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" target="_blank" rel="noopener"><img src="google-play-badge.svg" alt="Jetzt bei Google Play" class="play-badge"></a>
-    </div>
-  </div>
-</section>
-</section>
-<footer>
-<div class="container">
-<nav style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-bottom:20px;font-size:0.95rem;">
-<a href="index.html">Home</a>
-<a href="app-comparison.html">Apps</a>
-<a href="shop.html">Shop</a>
-<a href="testimonials.html">Testimonials</a>
-<a href="ressourcen.html">Ressourcen</a>
-<a href="coaching-tipps.html">Blog</a>
-<a href="faq.html">FAQ</a>
-<a href="hockey-statistik-guide.html">Statistik-Guide</a>
-<a href="about.html">Über uns</a>
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="terms.html">AGB</a>
-</nav>
-<p>© 2026 SmartHockey Products · 8200 Schaffhausen, Schweiz · 
-               <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a>
-</p>
+<div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.twa" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_light" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
+<a class="play-badge-link" href="https://play.google.com/store/apps/details?id=io.github.asaufzuege_sketch.smarthockey_inline" rel="noopener" target="_blank"><img alt="Jetzt bei Google Play" class="play-badge" src="google-play-badge.svg"/></a>
 </div>
-</footer>
-<script>
+</div>
+</section>
+</section>
+
+
+
+
+
+
+</main><footer>
+<div class="container">
+<div class="cols">
+<div class="fbrand"><img alt="" src="logo.png"/>SmartHockey Products</div>
+<nav>
+<a data-i18n="nav.home" href="index.html">Home</a>
+<a data-i18n="nav.apps" href="app-comparison.html">Apps</a>
+<a data-i18n="nav.shop" href="shop.html">Shop</a>
+<a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
+<a data-i18n="f.faq" href="faq.html">FAQ</a>
+<a data-i18n="f.guide" href="hockey-statistik-guide.html">Statistik-Guide</a>
+<a data-i18n="f.about" href="about.html">Über uns</a>
+<a data-i18n="f.imprint" href="impressum.html">Impressum</a>
+<a data-i18n="f.privacy" href="datenschutz.html">Datenschutz</a>
+<a data-i18n="f.terms" href="terms.html">AGB</a>
+</nav>
+</div>
+<div class="legal">
+<span>© 2026 SmartHockey Products · <span data-i18n="f.addr">8200 Schaffhausen, Schweiz</span> · <a href="mailto:smarthockeyproducts@gmail.com">smarthockeyproducts@gmail.com</a></span>
+</div>
+</div>
+</footer><div id="cookie-banner">
+<div class="cookie-content">
+<div class="cookie-text" data-i18n="cookie.text">Wir nutzen Cookies, um Google AdSense zu ermöglichen und Ihr Erlebnis zu verbessern. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</div>
+<button class="cookie-btn" data-i18n="cookie.ok" onclick="acceptCookies()">OK, verstanden</button>
+</div>
+</div><script>
         (function() {
         })();
-    </script>
-<script>
+    </script><script>
 function toggleAccordion(btn) {
   var body = document.getElementById(btn.getAttribute('aria-controls'));
   var isOpen = btn.classList.contains('open');
@@ -463,19 +388,7 @@ function toggleAccordion(btn) {
   body.classList.toggle('open', !isOpen);
   btn.setAttribute('aria-expanded', !isOpen);
 }
-</script>
-<!-- Hinweis: Für volle EWR/UK/IAB-TCF-2.2-Konformität sollte langfristig eine Google-zertifizierte CMP (iubenda, Cookiebot, Didomi, Termly) eingebunden werden. Diese einfache Lösung ist eine Übergangslösung. -->
-<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(15,15,30,0.97);color:#e0e0e0;padding:20px;z-index:9999;border-top:2px solid #2563eb;box-shadow:0 -4px 20px rgba(0,0,0,0.5);">
-<div class="cookie-content" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:15px;">
-<p class="cookie-text" style="margin:0;flex:1;min-width:280px;font-size:0.95rem;">
-      🍪 Diese Website verwendet Cookies und Drittanbieter-Dienste (z. B. Google AdSense), um Inhalte und Werbung anzuzeigen. Mehr in unserer <a href="datenschutz.html" style="color:#2563eb;">Datenschutzerklärung</a>.
-    </p>
-<div class="cookie-btns" style="display:flex;gap:10px;flex-wrap:wrap;">
-<button class="cookie-btn btn-accept" onclick="acceptCookies()" style="background:#2563eb;color:#fff;border:none;padding:10px 24px;border-radius:6px;font-weight:bold;cursor:pointer;">OK / Verstanden</button>
-</div>
-</div>
-</div>
-<script>
+</script><!-- Hinweis: Für volle EWR/UK/IAB-TCF-2.2-Konformität sollte langfristig eine Google-zertifizierte CMP (iubenda, Cookiebot, Didomi, Termly) eingebunden werden. Diese einfache Lösung ist eine Übergangslösung. --><script>
 (function(){
   try {
     window.acceptCookies = function() {
@@ -487,6 +400,9 @@ function toggleAccordion(btn) {
     }
   } catch(e) {}
 })();
-</script>
-</body>
+</script><script>
+document.addEventListener('click', function (e) { var d = document.getElementById('lang-dropdown'); var s = document.getElementById('lang-switcher'); if (d && s && !s.contains(e.target)) d.classList.remove('open'); });
+if (typeof window.acceptCookies !== 'function') { window.acceptCookies = function () { try { localStorage.setItem('cookie-consent', 'accepted'); } catch (e) {} document.getElementById('cookie-banner').style.display = 'none'; }; }
+try { if (!localStorage.getItem('cookie-consent')) document.getElementById('cookie-banner').style.display = 'block'; } catch (e) {}
+</script></body>
 </html>

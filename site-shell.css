@@ -1,0 +1,93 @@
+/* Shared shell (header, footer, background, cookie notice) for the older content pages. Generated from site.css. */
+:root {
+    --navy: #0b2545;
+    --ink: #1d2f45;
+    --muted: #5b6b7f;
+    --ice: #eaf3fa;
+    --ice-2: #d9e9f5;
+    --line: rgba(11, 37, 69, 0.10);
+    --red: #d7141e;
+    --red-dark: #b10f17;
+    --blue: #1f5fbf;
+    --card: rgba(255, 255, 255, 0.78);
+    --radius: 20px;
+    --shadow: 0 10px 30px rgba(11, 37, 69, 0.10), 0 2px 6px rgba(11, 37, 69, 0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: var(--ink);
+    background: var(--ice);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* the pond rink from the intro stays quietly in the background */
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -2;
+    background: url('intro/rink-16x9.jpg') center 35% / cover no-repeat;
+  }
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(234, 243, 250, 0.74) 0%, rgba(240, 246, 251, 0.84) 45%, rgba(246, 250, 253, 0.90) 100%);
+  }
+  @media (max-aspect-ratio: 1/1) { body::before { background-image: url('intro/rink-9x16.jpg'); background-position: center 40%; } }
+  header .container, footer .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+  /* ---------- Header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255, 255, 255, 0.38); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  header .container { display: flex; align-items: center; gap: 16px; min-height: 68px; position: relative; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .brand img { height: 38px; width: auto; filter: brightness(0) saturate(100%) invert(12%) sepia(40%) saturate(2200%) hue-rotate(195deg) brightness(92%); }
+  nav.main { display: flex; gap: 6px; margin-left: auto; align-items: center; }
+  nav.main a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .98rem; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+  nav.main a:hover { background: rgba(11, 37, 69, 0.06); }
+  nav.main a.active { color: var(--red); }
+  .burger-btn { display: none; margin-left: auto; background: none; border: 0; font-size: 1.7rem; color: var(--navy); cursor: pointer; padding: 6px 8px; }
+  @media (max-width: 860px) {
+    .burger-btn { display: block; }
+    nav.main { display: none; }
+    nav.main.mobile-open {
+      display: flex; flex-direction: column; align-items: stretch; position: absolute; top: 100%; left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.97); padding: 12px 18px 18px; gap: 2px; border-bottom: 1px solid var(--line);
+      box-shadow: 0 16px 30px rgba(11, 37, 69, 0.12);
+    }
+    nav.main.mobile-open a { padding: 12px 10px; font-size: 1.05rem; }
+  }
+  /* Language switcher */
+  #google_translate_element { position: absolute; left: -9999px; top: -9999px; visibility: hidden; }
+  .goog-te-banner-frame { display: none !important; }
+  body { top: 0 !important; position: static !important; }
+  .lang-switcher { position: relative; flex-shrink: 0; }
+  .lang-icon-btn { background: none; border: 0; cursor: pointer; color: var(--navy); display: flex; align-items: center; padding: 8px; border-radius: 10px; }
+  .lang-icon-btn:hover { background: rgba(11, 37, 69, 0.06); }
+  .lang-dropdown { display: none; position: absolute; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: 14px; min-width: 160px; box-shadow: var(--shadow); z-index: 9999; overflow: hidden; }
+  .lang-dropdown.open { display: block; }
+  .lang-dropdown a { display: block; padding: 10px 18px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+  .lang-dropdown a:hover { background: var(--ice); }
+
+  /* Footer */
+  footer { margin-top: 40px; background: var(--navy); color: rgba(255, 255, 255, 0.78); padding: 50px 0 calc(40px + env(safe-area-inset-bottom)); }
+  footer .cols { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+  footer .fbrand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 1.1rem; }
+  footer .fbrand img { height: 34px; filter: brightness(0) invert(1); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; max-width: 640px; }
+  footer nav a { color: rgba(255, 255, 255, 0.85); text-decoration: none; font-size: .95rem; }
+  footer nav a:hover { color: #fff; }
+  footer .legal { margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: .9rem; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  footer .legal a { color: #fff; }
+  .replay { background: none; border: 0; color: rgba(255, 255, 255, 0.75); font: inherit; cursor: pointer; text-decoration: underline; }
+
+  /* Cookie banner */
+  #cookie-banner { position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 1000; display: none; background: rgba(255, 255, 255, 0.96); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; box-shadow: 0 16px 40px rgba(11, 37, 69, 0.18); backdrop-filter: blur(8px); }
+  .cookie-content { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .cookie-text { font-size: .93rem; color: var(--ink); }
+  .cookie-btn { padding: 10px 22px; border-radius: 10px; font-weight: 700; cursor: pointer; border: 0; background: var(--navy); color: #fff; }
+
+/* whole app card opens the app page */
+.app { transition: transform .2s, box-shadow .2s; }
+.app:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(11, 37, 69, 0.16); }
+.app .card-link { position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
