@@ -76,13 +76,13 @@
 </head>
 <body><header>
 <div class="container">
-<a class="brand" href="index.html"><img alt="" src="logo.png"/><span>SmartHockey</span></a>
+<a class="brand" href="index.html"><img alt="" src="logo.png"/><span translate="no">SmartHockeyProducts</span></a>
 <nav class="main" id="main-nav">
 <a data-i18n="nav.home" href="index.html">Home</a>
 <a class="active" data-i18n="nav.apps" href="app-comparison.html">Apps</a>
 <a data-i18n="nav.shop" href="shop.html">Shop</a>
 <a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
-<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Know-how</a>
 <a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
 </nav>
 <button aria-label="Menü öffnen" class="burger-btn" data-i18n-attr="aria-label:menu" id="burger-btn" onclick="document.getElementById('main-nav').classList.toggle('mobile-open')">☰</button>
@@ -326,7 +326,7 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <h2>Unsere Empfehlung</h2>
 <p>Wenn du neu im Hockey-Statistik-Tracking bist, empfehlen wir dir, zunächst die Beschreibungen von <strong>SmartHockey Light</strong> (für Eishockey) und <strong>SmartHockey Inline</strong> (für Inline-Hockey) zu lesen. Beide Varianten eignen sich gut für Teams, die einen einfachen Einstieg in die digitale Datenerfassung suchen.</p>
 <p>Wenn du ein ernsthafter Trainer oder Teammanager bist, der die leistungsstärksten verfügbaren Funktionen möchte, ist <strong>SmartHockey Pro</strong> die richtige Wahl. Die erweiterten Analysen, das Multi-Team-Management, die Export-Funktionen und die exklusive <strong>Season-Goalie-Statistik</strong> machen es zum idealen Werkzeug für professionelles Coaching. Die Pro-Version ist jetzt regulär im Google Play Store verfügbar und kostet 5 USD pro Jahr.</p>
-<p>Alle drei Apps sind von SmartHockey Products entwickelt worden und ergänzen unsere Ratgeberinhalte für Statistik, Training und Spielanalyse. Spieldaten werden lokal im Browser gespeichert; weiterführende Inhalte findest du auch im <a href="ressourcen.html">Ressourcen-Hub</a>, in der  und in den <a href="faq.html">FAQ</a>.</p>
+<p>Alle drei Apps sind von SmartHockey Products entwickelt worden und ergänzen unsere Ratgeberinhalte für Statistik, Training und Spielanalyse. Spieldaten werden lokal im Browser gespeichert; weiterführende Inhalte findest du auch im <a href="ressourcen.html">Know-how-Übersicht</a>, in der  und in den <a href="faq.html">FAQ</a>.</p>
 </div>
 </div>
 <section style="padding:40px 0;text-align:center;background:rgba(15,52,96,0.7);">
@@ -358,7 +358,7 @@ Vergleiche alle drei Apps, lade sie direkt im Play Store herunter und scanne bei
 <a data-i18n="nav.apps" href="app-comparison.html">Apps</a>
 <a data-i18n="nav.shop" href="shop.html">Shop</a>
 <a data-i18n="nav.testimonials" href="testimonials.html">Testimonials</a>
-<a data-i18n="nav.resources" href="ressourcen.html">Ressourcen</a>
+<a data-i18n="nav.resources" href="ressourcen.html">Know-how</a>
 <a data-i18n="nav.blog" href="coaching-tipps.html">Blog</a>
 <a data-i18n="f.faq" href="faq.html">FAQ</a>
 <a data-i18n="f.guide" href="hockey-statistik-guide.html">Statistik-Guide</a>
@@ -404,5 +404,7 @@ function toggleAccordion(btn) {
 document.addEventListener('click', function (e) { var d = document.getElementById('lang-dropdown'); var s = document.getElementById('lang-switcher'); if (d && s && !s.contains(e.target)) d.classList.remove('open'); });
 if (typeof window.acceptCookies !== 'function') { window.acceptCookies = function () { try { localStorage.setItem('cookie-consent', 'accepted'); } catch (e) {} document.getElementById('cookie-banner').style.display = 'none'; }; }
 try { if (!localStorage.getItem('cookie-consent')) document.getElementById('cookie-banner').style.display = 'block'; } catch (e) {}
-</script></body>
+</script><script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'de',includedLanguages:'de,en,fr,ru,sv,fi,es',autoDisplay:false},'google_translate_element');}</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
 </html>

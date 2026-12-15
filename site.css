@@ -136,7 +136,7 @@
   @media (max-width: 520px) { .products { grid-template-columns: 1fr; } }
   .product { overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .2s; }
   .product:hover { transform: translateY(-4px); }
-  .product .img { background: linear-gradient(180deg, #ffffff 0%, #eef5fb 100%); aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .product .img { background: #ffffff; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 18px; }
   .product .img img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .product .body { padding: 18px 20px 22px; }
   .product h3 { color: var(--navy); font-size: 1.12rem; letter-spacing: -0.01em; }
@@ -275,3 +275,13 @@
 @media (max-aspect-ratio: 1/1) {
   .hero-bg::after { background: linear-gradient(180deg, rgba(240, 246, 251, 0.55) 0%, rgba(240, 246, 251, 0.72) 55%, rgba(234, 243, 250, 1) 100%); }
 }
+
+/* long brand name on narrow phones */
+@media (max-width: 440px) {
+  header .container { gap: 8px; padding: 0 14px; }
+  .brand { font-size: .98rem; gap: 8px; }
+  .brand img { height: 30px; }
+  .burger-btn { padding: 6px 4px; }
+  .lang-icon-btn { padding: 8px 4px; }
+}
+@media (max-width: 350px) { .brand { font-size: .88rem; } }
