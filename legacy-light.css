@@ -196,3 +196,8 @@ footer .social-foot a { color: rgba(255, 255, 255, .85) !important; }
 .gs-heat { margin-top: 8px; }
 .gs-area p { font-size: .9rem; margin-top: 8px; line-height: 1.5; }
 .gs-note { margin-top: 22px; font-size: .88rem; color: var(--lg-muted) !important; }
+.gs-grid3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .gs-grid3 { grid-template-columns: 1fr; } }
+.gs-svg text.gs-bl { font-size: 18px; font-weight: 700; fill: #0b2545; text-anchor: end; }
+.gs-svg text.gs-bv { font-size: 18px; font-weight: 800; fill: #0b2545; text-anchor: start; }
+.gs-tip-wide { margin-top: 20px; }
