@@ -1,6 +1,7 @@
 /* SmartHockey website texts in 7 languages. Keys missing in a language fall back to German. */
 window.SH_STRINGS = {
 de: {
+  "tab.h": "So funktioniert SmartHockey Pro", "tab.sub": "Der ganze Ablauf vom ersten Team bis zum Export. Tippe auf einen Schritt, um direkt dorthin zu springen.", "tab.c1.t": "Team erfassen", "tab.c1.d": "Team anlegen und benennen.", "tab.c2.t": "Spieler erfassen", "tab.c2.d": "Nummer, Name, Position – Goalies oben.", "tab.c3.t": "Line-Up ändern", "tab.c3.d": "Ausgeglichene oder Power-Linien mit einem Tipp.", "tab.c4.t": "Statistiken erfassen", "tab.c4.d": "Linie aufs Eis, Schüsse, Tore und Assists mit Ort und Zeit.", "tab.c5.t": "Eiszeiten anzeigen", "tab.c5.d": "Die Eiszeit jedes Spielers läuft live mit.", "tab.c6.t": "Season auswerten", "tab.c6.d": "Spiel übernehmen, sortieren, Goalie-Statistik.", "tab.c7.t": "Season Map & Momentum", "tab.c7.d": "Wo Tore fallen und wann dein Team das Spiel dominiert.", "tab.c8.t": "Export", "tab.c8.d": "Season Map als PDF, Spiel und Saison als CSV.",
   "title.home": "SmartHockey Products – Apps im Play Store & Hockey-Shop",
   "title.light": "SmartHockey Light – kostenlose Hockey-Statistik-App",
   "title.pro": "SmartHockey Pro – Hockey-Statistik für ambitionierte Teams",
@@ -81,6 +82,7 @@ de: {
   "inline.x6.t": "Kein Abo", "inline.x6.d": "Einmal 1 USD bezahlen – alle Funktionen dauerhaft nutzen."
 },
 en: {
+  "tab.h": "How SmartHockey Pro works", "tab.sub": "The whole workflow from your first team to the export. Tap a step to jump straight to it.", "tab.c1.t": "Create a team", "tab.c1.d": "Add your team and give it a name.", "tab.c2.t": "Add players", "tab.c2.d": "Number, name, position – goalies on top.", "tab.c3.t": "Change the line-up", "tab.c3.d": "Balanced or power lines with one tap.", "tab.c4.t": "Track stats", "tab.c4.d": "Line on the ice, shots, goals and assists with location and time.", "tab.c5.t": "Show ice time", "tab.c5.d": "Every player's ice time runs live.", "tab.c6.t": "Analyse the season", "tab.c6.d": "Add the game, sort, check goalie stats.", "tab.c7.t": "Season map & momentum", "tab.c7.d": "Where goals happen and when your team dominates.", "tab.c8.t": "Export", "tab.c8.d": "Season map as PDF, game and season as CSV.",
   "title.home": "SmartHockey Products – Hockey apps on Google Play & shop",
   "title.light": "SmartHockey Light – free hockey stats app",
   "title.pro": "SmartHockey Pro – hockey stats for ambitious teams",
@@ -159,6 +161,7 @@ en: {
   "inline.x6.t": "No subscription", "inline.x6.d": "Pay 1 USD once – use every feature for good."
 },
 fr: {
+  "tab.h": "Comment fonctionne SmartHockey Pro", "tab.sub": "Tout le déroulement, de la première équipe à l'export. Touchez une étape pour y accéder directement.", "tab.c1.t": "Créer l'équipe", "tab.c1.d": "Ajoutez votre équipe et donnez-lui un nom.", "tab.c2.t": "Ajouter les joueurs", "tab.c2.d": "Numéro, nom, position – les gardiens en haut.", "tab.c3.t": "Modifier les lignes", "tab.c3.d": "Lignes équilibrées ou offensives d'un geste.", "tab.c4.t": "Saisir les stats", "tab.c4.d": "Ligne sur la glace, tirs, buts et passes avec lieu et temps.", "tab.c5.t": "Temps de glace", "tab.c5.d": "Le temps de glace de chaque joueur défile en direct.", "tab.c6.t": "Analyser la saison", "tab.c6.d": "Ajouter le match, trier, voir les stats des gardiens.", "tab.c7.t": "Carte de saison & momentum", "tab.c7.d": "Où tombent les buts et quand votre équipe domine.", "tab.c8.t": "Export", "tab.c8.d": "Carte de saison en PDF, match et saison en CSV.",
   "title.home": "SmartHockey Products – Applis hockey sur Google Play & boutique",
   "title.light": "SmartHockey Light – appli gratuite de statistiques de hockey",
   "title.pro": "SmartHockey Pro – statistiques de hockey pour équipes ambitieuses",
@@ -237,6 +240,7 @@ fr: {
   "inline.x6.t": "Sans abonnement", "inline.x6.d": "Payez 1 USD une fois – toutes les fonctions pour toujours."
 },
 ru: {
+  "tab.h": "Как работает SmartHockey Pro", "tab.sub": "Весь процесс – от первой команды до экспорта. Нажмите на шаг, чтобы перейти к нему.", "tab.c1.t": "Создать команду", "tab.c1.d": "Добавьте команду и дайте ей название.", "tab.c2.t": "Добавить игроков", "tab.c2.d": "Номер, имя, позиция – вратари сверху.", "tab.c3.t": "Изменить состав", "tab.c3.d": "Сбалансированные или ударные звенья одним касанием.", "tab.c4.t": "Вести статистику", "tab.c4.d": "Звено на льду, броски, голы и передачи с местом и временем.", "tab.c5.t": "Игровое время", "tab.c5.d": "Время каждого игрока на льду идёт в реальном времени.", "tab.c6.t": "Анализ сезона", "tab.c6.d": "Добавить матч, сортировать, статистика вратарей.", "tab.c7.t": "Карта сезона и моментум", "tab.c7.d": "Где забиваются голы и когда команда доминирует.", "tab.c8.t": "Экспорт", "tab.c8.d": "Карта сезона в PDF, матч и сезон в CSV.",
   "title.home": "SmartHockey Products – хоккейные приложения в Google Play и магазин",
   "title.light": "SmartHockey Light – бесплатное приложение хоккейной статистики",
   "title.pro": "SmartHockey Pro – хоккейная статистика для амбициозных команд",
@@ -315,6 +319,7 @@ ru: {
   "inline.x6.t": "Без подписки", "inline.x6.d": "Заплатите 1 USD один раз – все функции навсегда."
 },
 sv: {
+  "tab.h": "Så fungerar SmartHockey Pro", "tab.sub": "Hela flödet från första laget till exporten. Tryck på ett steg för att hoppa dit.", "tab.c1.t": "Skapa laget", "tab.c1.d": "Lägg till laget och ge det ett namn.", "tab.c2.t": "Lägg in spelare", "tab.c2.d": "Nummer, namn, position – målvakter överst.", "tab.c3.t": "Ändra kedjorna", "tab.c3.d": "Balanserade kedjor eller powerkedjor med ett tryck.", "tab.c4.t": "Registrera statistik", "tab.c4.d": "Kedjan på isen, skott, mål och assist med plats och tid.", "tab.c5.t": "Visa istid", "tab.c5.d": "Varje spelares istid räknas live.", "tab.c6.t": "Analysera säsongen", "tab.c6.d": "Lägg till matchen, sortera, se målvaktsstatistik.", "tab.c7.t": "Säsongskarta & momentum", "tab.c7.d": "Var målen görs och när laget dominerar.", "tab.c8.t": "Export", "tab.c8.d": "Säsongskartan som PDF, match och säsong som CSV.",
   "title.home": "SmartHockey Products – hockeyappar på Google Play & butik",
   "title.light": "SmartHockey Light – gratis app för hockeystatistik",
   "title.pro": "SmartHockey Pro – hockeystatistik för ambitiösa lag",
@@ -393,6 +398,7 @@ sv: {
   "inline.x6.t": "Ingen prenumeration", "inline.x6.d": "Betala 1 USD en gång – alla funktioner för alltid."
 },
 fi: {
+  "tab.h": "Näin SmartHockey Pro toimii", "tab.sub": "Koko kulku ensimmäisestä joukkueesta vientiin. Napauta vaihetta siirtyäksesi suoraan siihen.", "tab.c1.t": "Luo joukkue", "tab.c1.d": "Lisää joukkue ja anna sille nimi.", "tab.c2.t": "Lisää pelaajat", "tab.c2.d": "Numero, nimi, pelipaikka – maalivahdit ylimpänä.", "tab.c3.t": "Muuta ketjuja", "tab.c3.d": "Tasapainoiset tai tehoketjut yhdellä napautuksella.", "tab.c4.t": "Kirjaa tilastot", "tab.c4.d": "Ketju jäälle, laukaukset, maalit ja syötöt paikan ja ajan kanssa.", "tab.c5.t": "Näytä peliaika", "tab.c5.d": "Jokaisen pelaajan peliaika kulkee livenä.", "tab.c6.t": "Analysoi kausi", "tab.c6.d": "Lisää ottelu, lajittele, katso maalivahtitilastot.", "tab.c7.t": "Kausikartta & momentum", "tab.c7.d": "Mistä maalit syntyvät ja milloin joukkue hallitsee.", "tab.c8.t": "Vienti", "tab.c8.d": "Kausikartta PDF:nä, ottelu ja kausi CSV:nä.",
   "title.home": "SmartHockey Products – jääkiekkosovellukset Google Playssa & kauppa",
   "title.light": "SmartHockey Light – ilmainen jääkiekkotilastosovellus",
   "title.pro": "SmartHockey Pro – jääkiekkotilastot kunnianhimoisille joukkueille",
@@ -471,6 +477,7 @@ fi: {
   "inline.x6.t": "Ei tilausta", "inline.x6.d": "Maksa 1 USD kerran – kaikki toiminnot pysyvästi."
 },
 es: {
+  "tab.h": "Así funciona SmartHockey Pro", "tab.sub": "Todo el proceso, del primer equipo a la exportación. Toca un paso para ir directamente a él.", "tab.c1.t": "Crear el equipo", "tab.c1.d": "Añade tu equipo y ponle nombre.", "tab.c2.t": "Añadir jugadores", "tab.c2.d": "Número, nombre, posición – porteros arriba.", "tab.c3.t": "Cambiar las líneas", "tab.c3.d": "Líneas equilibradas o de ataque con un toque.", "tab.c4.t": "Registrar estadísticas", "tab.c4.d": "Línea en pista, tiros, goles y asistencias con lugar y tiempo.", "tab.c5.t": "Tiempo en pista", "tab.c5.d": "El tiempo de cada jugador corre en vivo.", "tab.c6.t": "Analizar la temporada", "tab.c6.d": "Añadir el partido, ordenar, ver estadísticas de porteros.", "tab.c7.t": "Mapa de temporada y momentum", "tab.c7.d": "Dónde caen los goles y cuándo domina tu equipo.", "tab.c8.t": "Exportar", "tab.c8.d": "Mapa de temporada en PDF, partido y temporada en CSV.",
   "title.home": "SmartHockey Products – Apps de hockey en Google Play y tienda",
   "title.light": "SmartHockey Light – app gratuita de estadísticas de hockey",
   "title.pro": "SmartHockey Pro – estadísticas de hockey para equipos ambiciosos",
