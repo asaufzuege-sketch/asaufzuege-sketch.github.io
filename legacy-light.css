@@ -201,3 +201,9 @@ footer .social-foot a { color: rgba(255, 255, 255, .85) !important; }
 .gs-svg text.gs-bl { font-size: 18px; font-weight: 700; fill: #0b2545; text-anchor: end; }
 .gs-svg text.gs-bv { font-size: 18px; font-weight: 800; fill: #0b2545; text-anchor: start; }
 .gs-tip-wide { margin-top: 20px; }
+
+/* mobile: wide tables scroll inside their box, long words in headings wrap */
+@media (max-width: 760px) {
+  table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+}
