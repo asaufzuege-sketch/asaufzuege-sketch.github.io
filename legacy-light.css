@@ -201,7 +201,10 @@ footer .social-foot a { color: rgba(255, 255, 255, .85) !important; }
 .gs-svg text.gs-bl { font-size: 18px; font-weight: 700; fill: #0b2545; text-anchor: end; }
 .gs-svg text.gs-bv { font-size: 18px; font-weight: 800; fill: #0b2545; text-anchor: start; }
 .gs-tip-wide { margin-top: 20px; }
-.ps-glossary { margin-top: 22px; }
+.gs-lead { margin-top: 4px; }
+.ps-wide { margin-top: 22px; }
+.ps-wide ul { columns: 2; }
+@media (max-width: 900px) { .ps-wide ul { columns: 1; } }
 .ps-glossary ul { margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 36px; }
 .ps-glossary li { margin: 0 0 10px; line-height: 1.55; break-inside: avoid; }
 @media (max-width: 900px) { .ps-glossary ul { columns: 1; } }
